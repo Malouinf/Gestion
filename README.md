@@ -1,4 +1,9 @@
-# Devma — suivi commercial connecté
+# Devma — CRM et pilote SaaS multi-entreprises
+
+Le mode SaaS ajoute comptes, entreprises isolées, collaborateurs, modules activables, projets, tâches, dépenses et catalogue de prestations. **Démarrer : `Demarrer-SaaS.command`**, puis créer votre compte sur http://127.0.0.1:8767/login. Guide de lancement, droits, déploiement et limites : **[SAAS.md](SAAS.md)**. La version est un pilote ; les abonnements payants et la facturation ne sont pas encore implémentés.
+
+## Mode local historique
+
 Version locale du 15 octobre 2026. Devis sur mesure avec PDF, simulateur et export de sélection pour Brevo disponibles ; Brevo n’est pas connecté. L’ancien envoi SMTP local reste implémenté, sans envoi déclenché pendant le développement. La base de travail existante est conservée ; aucune autorisation de réception n’a été inventée.
 
 ## Démarrer

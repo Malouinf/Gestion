@@ -46,9 +46,9 @@ class Pages(Canvas):
 
 def build(s):
  out=io.BytesIO();d=s['data'];p=s['supplier'];t=s['totals'];draft=s.get('draft',False)
- ref=s.get('number') or 'BROUILLON - SANS NUMERO';doc=SimpleDocTemplate(out,pagesize=A4,rightMargin=40,leftMargin=40,topMargin=58,bottomMargin=47,title='Devma - '+ref,author=value(p['legal_name']))
+ ref=s.get('number') or 'BROUILLON - SANS NUMERO';doc=SimpleDocTemplate(out,pagesize=A4,rightMargin=40,leftMargin=40,topMargin=58,bottomMargin=47,title=(p.get('trade_name') or p.get('legal_name') or 'Devis')+' - '+ref,author=value(p['legal_name']))
  def frame(c,doc):
-  c.saveState();c.setFillColor(PURPLE);c.setFont('DevmaBold',14);c.drawString(40,A4[1]-33,'Devma');c.setFillColor(MUTED);c.setFont('Devma',7);c.drawRightString(A4[0]-40,A4[1]-30,'DEVIS DE PRESTATIONS WEB')
+  c.saveState();c.setFillColor(PURPLE);c.setFont('DevmaBold',14);c.drawString(40,A4[1]-33,clean(p.get('trade_name') or p.get('legal_name') or 'Devis')[:40]);c.setFillColor(MUTED);c.setFont('Devma',7);c.drawRightString(A4[0]-40,A4[1]-30,'DEVIS DE PRESTATIONS')
   c.setStrokeColor(LINE);c.line(40,A4[1]-42,A4[0]-40,A4[1]-42);c.line(40,38,A4[0]-40,38);c.setFont('Devma',6.4);c.drawString(40,24,clean(ref)+'  |  '+s['legal_version'])
   if draft:
    c.saveState();c.translate(A4[0]/2,A4[1]/2);c.rotate(40);c.setFillColor(colors.HexColor('#eeeef5'));c.setFont('DevmaBold',49);c.drawCentredString(0,0,'BROUILLON');c.restoreState()

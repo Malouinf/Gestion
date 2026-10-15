@@ -48,8 +48,10 @@ class Handler(BaseHTTPRequestHandler):
         files={'/clients.js':('clients.js','text/javascript; charset=utf-8'),'/':('index.html','text/html; charset=utf-8'),'/app.js':('app.js','text/javascript; charset=utf-8'),'/dashboard.js':('dashboard.js','text/javascript; charset=utf-8'),'/estimator.js':('estimator.js','text/javascript; charset=utf-8'),'/quotes.js':('quotes.js','text/javascript; charset=utf-8'),'/app.css':('app.css','text/css; charset=utf-8')}
         if path not in files:return self.output(404,{'error':'Introuvable.'})
         file,ctype=files[path];self.output(200,(ROOT/'web'/file).read_bytes(),ctype)
+    def request_origin(self):
+        return f'http://127.0.0.1:{self.server.server_port}'
     def do_POST(self):
-        origin=f'http://127.0.0.1:{self.server.server_port}'
+        origin=self.request_origin()
         public=urlsplit(self.path).path=='/fiche-client/api.php'
         if not self.allowed() or (not public and not self.auth()) or self.headers.get('Origin')!=origin:return self.output(403,{'error':'Requête hors de cette application refusée.'})
         if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.output(415,{'error':'JSON requis.'})

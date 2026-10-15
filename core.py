@@ -172,7 +172,10 @@ class Store:
                 context=f"Point de départ de ma proposition : {p['observation']}\n\n" if p['observation'] else ''
                 angle=f" Voici une piste à examiner ensemble : {p['angle']}" if p['angle'] else ''
                 source=f"\n\nSource de l’observation : {p['source']}" if p['source'] and p['observation'] else ''
-                body=f"Bonjour,\n\n{context}Je prépare Devma, une activité de création de sites pour les artisans.{angle}\n\nSi un projet de site est d’actualité pour {name}, je peux vous montrer une démonstration et en discuter pendant quinze minutes. Cela vous serait-il utile ?{source}"
+                settings=self.settings()
+                intro=settings.get('commercial_intro','Je prépare Devma, une activité de création de sites pour les artisans.')
+                proposal=settings.get('commercial_proposal',f"Si un projet de site est d’actualité pour {name}, je peux vous montrer une démonstration et en discuter pendant quinze minutes. Cela vous serait-il utile ?")
+                body=f"Bonjour,\n\n{context}{intro}{angle}\n\n{proposal}{source}"
             elif kind=='relance1':
                 subject=f'Suite à mon message — {name}'[:180]
                 body=f"Bonjour,\n\nJe reviens sur mon précédent message concernant la présentation des prestations de {name}. La piste proposée était : {p['angle']}\n\nSi vous avez un besoin en ce moment, je peux vous présenter un exemple lors d’un échange de quinze minutes. Sinon, dites-le-moi et je clôturerai ce suivi."
