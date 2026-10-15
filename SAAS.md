@@ -1,4 +1,6 @@
-# Devma SaaS — version pilote multi-entreprises
+# Gestrivo — version pilote multi-entreprises
+
+**Gestrivo** est conçu par **Devma Digital Studio** pour le domaine `gestrivo.devma.fr`. Voir [HOSTINGER.md](HOSTINGER.md) pour la préparation de cet hébergement.
 
 Cette version ajoute des comptes et des espaces entreprises au CRM existant. Elle est destinée à une validation pilote avant lancement commercial. Le mode local historique reste disponible avec `Demarrer.command`.
 
@@ -24,7 +26,7 @@ Les comptes sont stockés dans `data/saas/accounts.sqlite3`. Chaque entreprise p
 - Collaborateur : clients, prospects, devis, campagnes, projets et tâches. Les changements d’identité/conditions communes et les exports complets sont refusés côté serveur. Le téléchargement d’un devis reste possible.
 - Lecteur : consultation, calcul indicatif et téléchargement des devis ; les modifications et les exports complets sont refusés côté serveur.
 - Changer son mot de passe révoque toutes ses sessions. Retirer un membre ou changer son rôle révoque ses sessions dans l’espace concerné.
-- Modules : projets, tâches, dépenses, catalogue, campagnes, simulateur, devis, messagerie et demandes à l’assistant. Le propriétaire les active dans **Mon entreprise et mon compte**. Les clients et prospects constituent le socle. Désactiver conserve les données et bloque les actions du module ; ce réglage ne constitue pas une nouvelle frontière de confidentialité à l’intérieur de l’équipe.
+- Modules : projets, tâches, dépenses, catalogue, campagnes, simulateur, devis et messagerie. Le propriétaire les active dans **Mon entreprise et mon compte**. Les clients et prospects constituent le socle. Désactiver conserve les données et bloque les actions du module ; ce réglage ne constitue pas une nouvelle frontière de confidentialité à l’intérieur de l’équipe.
 
 ## Outils de pilotage
 
@@ -72,7 +74,7 @@ Les comptes, équipes, espaces isolés, modules et outils de pilotage sont impl�
 - La facturation des clients des entrepreneurs, les avoirs, paiements, rapprochements bancaires, déclarations et facturation électronique ne sont pas implémentés. Le module existant produit des devis, pas des factures.
 - Les devis et le simulateur proviennent d’une activité de prestations web B2B française. Les conditions communes se modifient par entreprise. La TVA, les clauses et les cas pris en charge ne sont pas universels : ne pas les présenter comme des modèles validés pour tous les métiers ou pays. Le nouveau catalogue est généraliste ; les modèles de devis web restent des exemples explicites.
 - Le portail client historique est bloqué en mode SaaS : ses URLs locales, son identité et son déploiement Hostinger ne conviennent pas à plusieurs entreprises. Il faut un portail public avec routage des entreprises et ses propres contrôles avant activation.
-- Brevo, lecture de la boîte et demandes à Codex conservent leur fonctionnement manuel documenté. Aucun agent, synchronisation ou notification n’est exécuté à l’arrière-plan. Le connecteur de ce chat n’est pas une connexion pour tous les utilisateurs SaaS.
+- L’export Brevo reste un dossier de données à vérifier, pas un connecteur ni une liste directement importable. La lecture de la boîte se fait dans le webmail du fournisseur ; Gestrivo gère l’envoi SMTP et son journal. Aucun assistant ou traitement par conversation n’est intégré.
 - Pas de validation automatique d’email, récupération de mot de passe par email, MFA, politique de rétention automatisée, journal d’administration complet ni supervision de disponibilité. Configurer le support, les mentions, les contrats et les traitements de données du service avant lancement commercial.
 - Pas de migration de données privées du Mac vers un hébergement ni de restauration dans un autre espace par le navigateur. Une migration réelle nécessite la base source et une procédure contrôlée de correspondance avec l’entreprise destinataire.
 - SQLite et une instance conviennent à un pilote ; la montée en charge, les tâches distribuées et un stockage documentaire externe restent à concevoir et tester avant déploiement à grande échelle.

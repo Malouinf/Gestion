@@ -82,7 +82,7 @@ class SaaSHandler(Handler):
             self.bind_store(s)
             if path=='/api/state':
                 if not self.auth():return self.output(403,{'error':'Session invalide.'})
-                state=self.server.store.snapshot();state['saas']={'modules':self.gateway.accounts.modules(s['tenant']),'role':s['role']}
+                state=self.server.store.snapshot();state.pop('requests',None);state['settings'].pop('chat_mail',None);state['saas']={'modules':self.gateway.accounts.modules(s['tenant']),'role':s['role']}
                 import operations
                 state['service_catalog']=[r for r in operations.listing(self.server.store)['records'] if r['kind']=='offers' and r['data']['status']=='active']
                 return self.output(200,state)
@@ -124,8 +124,9 @@ class SaaSHandler(Handler):
         s=self.session()
         if not s:return self.output(401,{'error':'Connexion requise.'})
         if not self.auth():return self.output(403,{'error':'Session invalide.'})
+        if path=='/api/request':return self.output(404,{'error':'Fonction indisponible.'})
         enabled=self.gateway.accounts.modules(s['tenant'])
-        module_routes={'/api/quotes/':'quotes','/api/business':'quotes','/api/estimate':'estimator','/api/estimates/':'estimator','/api/drafts/':'campaigns','/api/draft':'campaigns','/api/preview':'campaigns','/api/send':'campaigns','/api/cancel':'campaigns','/api/handoff':'campaigns','/api/request':'assistant'}
+        module_routes={'/api/quotes/':'quotes','/api/business':'quotes','/api/estimate':'estimator','/api/estimates/':'estimator','/api/drafts/':'campaigns','/api/draft':'campaigns','/api/preview':'campaigns','/api/send':'campaigns','/api/cancel':'campaigns','/api/handoff':'campaigns'}
         if any(path.startswith(prefix) and module not in enabled for prefix,module in module_routes.items()):return self.output(403,{'error':'Ce module est désactivé pour votre entreprise.'})
         if path in ('/api/operations/save','/api/operations/delete'):
             if s['role']=='viewer':return self.output(403,{'error':'Accès en lecture seule.'})
@@ -166,7 +167,7 @@ if __name__=='__main__':
     p.add_argument('--origin',default=os.environ.get('SAAS_ORIGIN','http://127.0.0.1:8767'))
     p.add_argument('--open-registration',action='store_true',default=os.environ.get('SAAS_REGISTRATION')=='open')
     a=p.parse_args();srv=make_saas(a.data,a.origin,a.host,a.port,a.open_registration)
-    print(f'Devma SaaS — {a.origin} — inscriptions '+('ouvertes' if a.open_registration else 'sur invitation'),flush=True)
+    print(f'Gestrivo — {a.origin} — inscriptions '+('ouvertes' if a.open_registration else 'sur invitation'),flush=True)
     try:srv.serve_forever()
     except KeyboardInterrupt:pass
     finally:srv.server_close()

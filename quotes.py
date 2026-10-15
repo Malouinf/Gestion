@@ -204,11 +204,7 @@ def pdf_bytes(snapshot,draft=False):
  if importlib.util.find_spec('reportlab'):
   from quote_pdf import build
   return build(payload)
- runtime=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3'
- if not runtime.is_file():raise ValueError('Génération PDF indisponible : utiliser le Python fourni avec Codex ou installer reportlab depuis requirements.txt.')
- result=subprocess.run([str(runtime),str(ROOT/'quote_pdf.py')],input=json.dumps(payload,ensure_ascii=False).encode(),stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=45)
- if result.returncode or not result.stdout.startswith(b'%PDF-'):raise ValueError('Échec de génération PDF ; aucun numéro ne doit être consommé. Vérifier le moteur PDF.')
- return result.stdout
+ raise ValueError('Génération PDF indisponible : installer reportlab depuis requirements.txt dans l’environnement Python du serveur.')
 
 def event(c,id,kind,detail):c.execute('INSERT INTO quote_events(quote_id,created,event,detail) VALUES(?,?,?,?)',(id,stamp(),kind,json.dumps(detail,ensure_ascii=False)))
 def raw(store,id):

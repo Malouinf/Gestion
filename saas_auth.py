@@ -10,7 +10,7 @@ from pathlib import Path
 from core import Store, Problem, valid_email
 
 ROLES = {'owner', 'editor', 'viewer'}
-MODULES = ('projects','tasks','expenses','offers','campaigns','estimator','quotes','messages','assistant')
+MODULES = ('projects','tasks','expenses','offers','campaigns','estimator','quotes','messages')
 
 def password_hash(password, salt):
     return hashlib.scrypt(password.encode(), salt=bytes.fromhex(salt), n=16384, r=8, p=1).hex()
@@ -133,7 +133,7 @@ class Accounts:
         import json
         with self.db() as c:
             row=c.execute('SELECT enabled FROM modules WHERE tenant=?',(tid,)).fetchone()
-            return json.loads(row[0]) if row else list(MODULES)
+            return [key for key in json.loads(row[0]) if key in MODULES] if row else list(MODULES)
 
     def details(self,s):
         with self.db() as c:

@@ -12,4 +12,5 @@ export SAAS_HOST=127.0.0.1
 export SAAS_REGISTRATION=open
 export PORT=8767
 open "$SAAS_ORIGIN/login"
+print 'Gestrivo — Conçu par Devma Digital Studio'
 exec .venv/bin/python saas_wsgi.py

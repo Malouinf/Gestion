@@ -90,6 +90,10 @@ class SaaSHttpTests(unittest.TestCase):
     def test_auth_cookie_csrf_host_and_private_routes(self):
         self.assertEqual(self.req('/')[0],303);self.assertEqual(self.req('/api/session')[0],401)
         cookie,csrf=self.account();self.assertEqual(self.req('/api/state',cookie=cookie,csrf=csrf)[0],200)
+        state=self.req('/api/state',cookie=cookie,csrf=csrf)[2]
+        self.assertNotIn('requests',state);self.assertNotIn('chat_mail',state['settings'])
+        self.assertNotIn('assistant',self.req('/api/session',cookie=cookie)[2]['modules'])
+        self.assertEqual(self.req('/api/request',{'ids':[],'instruction':'Legacy request'},cookie,csrf)[0],404)
         self.assertEqual(self.req('/api/state',cookie=cookie)[0],403)
         self.assertEqual(self.req('/api/prospects',{'entreprise':'X'},cookie,csrf,{'Origin':'https://evil.example'})[0],403)
         self.assertEqual(self.req('/api/session',cookie=cookie,extra={'Host':'evil.example'})[0],403)
