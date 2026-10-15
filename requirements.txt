@@ -1,0 +1,2 @@
+# Optional outside Codex: this Mac uses the bundled Python runtime for PDF.
+reportlab>=4,<5

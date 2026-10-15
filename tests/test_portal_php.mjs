@@ -1,0 +1,41 @@
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const modules=process.env.DEVMA_PHP_MODULES;
+const source=name=>modules?pathToFileURL(path.join(modules,name,'index.js')).href:name;
+const {PHP}=await import(source('@php-wasm/universal'));
+const {loadNodeRuntime}=await import(source('@php-wasm/node'));
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const php=new PHP(await loadNodeRuntime('8.3',{emscriptenOptions:{processId:1}}));
+for(const p of ['/qa','/qa/public_html','/qa/public_html/fiche-client','/qa/devma-client-private'])php.mkdir(p);
+php.writeFile('/qa/public_html/fiche-client/api.php',await fs.readFile(root+'/hostinger-portal/api.php'));
+const key='temporary-qa-key-not-production-'.repeat(2);
+php.writeFile('/qa/devma-client-private/config.php','<?php return '+`json_decode('${JSON.stringify({admin_key:key,origin:'https://devma.fr',controller:'Fictif QA',privacy:'Notice de test'})}',true);`);
+let checks=0;
+async function call(action,payload={},admin=false,server={}){
+ const body=JSON.stringify({action,...payload});const r=await php.run({scriptPath:'/qa/public_html/fiche-client/api.php',method:'POST',body:new TextEncoder().encode(body),headers:{'Content-Type':'application/json','Host':'devma.fr:80'},$_SERVER:{DOCUMENT_ROOT:'/qa/public_html',HTTPS:'on',REQUEST_METHOD:'POST',CONTENT_TYPE:'application/json',CONTENT_LENGTH:String(Buffer.byteLength(body)),REMOTE_ADDR:'192.0.2.1',HTTP_ORIGIN:'https://devma.fr',HTTP_AUTHORIZATION:admin?'Bearer '+key:'',...server}});
+ if(r.errors)throw Error(r.errors);return {status:r.httpStatusCode,json:JSON.parse(r.text)};
+}
+function check(actual,expected,label){assert.equal(actual,expected,label);checks++;}
+check((await call('health',{},true)).status,200,'admin health');
+check((await call('health')).status,403,'admin unauthorized');
+check((await call('health',{},true,{HTTPS:''})).status,503,'HTTPS mandatory');
+const create=async(id,code,expires=Math.floor(Date.now()/1000)+86400)=>{const salt='a'.repeat(32);return call('create',{invitation:{id,salt,code_hash:crypto.createHash('sha256').update(salt+code).digest('hex'),expires,client_ref:'1'}},true);};
+const id='A'.repeat(32),code='ABCDEFGH2345';check((await create(id,code)).status,200,'create');
+check((await call('check',{id,code:'wrong'})).status,400,'wrong code');
+check((await call('check',{id,code},false,{HTTP_ORIGIN:'https://evil.example'})).status,403,'wrong origin');
+check((await call('check',{id,code})).json.privacy,'Notice de test','check valid');
+check((await call('submit',{id,code,data:{name:'QA','email':'qa@example.org',notes:'injection'}})).status,400,'unknown private field');
+check((await call('submit',{id,code,data:{name:'x'.repeat(201),email:'qa@example.org'}})).status,400,'name length');
+check((await call('submit',{id,code,data:{name:'QA','email':'qa@example.org',activity:'é'.repeat(301)}})).status,400,'unicode length');
+check((await call('submit',{id,code,data:{name:'QA','email':'qa@example.org'}})).status,200,'submission');
+check((await call('submit',{id,code,data:{name:'QA','email':'qa@example.org'}})).status,400,'single use');
+const rows=(await call('submissions',{},true)).json.submissions;check(rows.length,1,'one pending response');
+check((await call('ack',{id:rows[0].id},true)).status,200,'ack');check((await call('submissions',{},true)).json.submissions.length,0,'deleted after ack');
+const locked='B'.repeat(32);await create(locked,code);for(let i=0;i<5;i++)await call('check',{id:locked,code:'bad'});check((await call('check',{id:locked,code})).status,400,'five wrong locked');
+const revoked='C'.repeat(32);await create(revoked,code);await call('revoke',{id:revoked},true);check((await call('check',{id:revoked,code})).status,400,'revoked');
+const iplimit='D'.repeat(32);await create(iplimit,code);let last;for(let i=0;i<31;i++)last=await call('check',{id:iplimit,code},false,{REMOTE_ADDR:'192.0.2.2'});check(last.status,429,'IP limit');
+const exp='E'.repeat(32);check((await create(exp,code,Math.floor(Date.now()/1000)-1)).status,503,'expired invitation refused at creation');
+console.log(JSON.stringify({php:'8.3 WASM',checks,passed:true}));php.exit();

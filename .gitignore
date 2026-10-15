@@ -1,0 +1,16 @@
+data/
+__pycache__/
+*.pyc
+
+# Fichiers locaux et secrets
+.DS_Store
+tmp/
+.venv/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+hostinger-private/config.php
+hostinger-private/state.json
