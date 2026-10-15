@@ -87,7 +87,7 @@ class Handler(BaseHTTPRequestHandler):
                 result=save_common_conditions(s,x['values'],x['version'])
             elif path=='/api/quotes/create':
                 from quotes import create
-                result=create(s,x.get('prospect'),x.get('template','custom'),x.get('parent'))
+                result=create(s,x.get('prospect'),x.get('template','custom'),x.get('parent'),x.get('client'))
             elif path=='/api/quotes/get':
                 from quotes import get
                 result=get(s,x['id'])

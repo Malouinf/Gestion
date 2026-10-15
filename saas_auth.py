@@ -10,7 +10,7 @@ from pathlib import Path
 from core import Store, Problem, valid_email
 
 ROLES = {'owner', 'editor', 'viewer'}
-MODULES = ('projects','tasks','expenses','offers','campaigns','estimator','quotes','messages')
+MODULES = ('clients','prospects','reports','projects','tasks','expenses','offers','campaigns','estimator','quotes','messages')
 
 def password_hash(password, salt):
     return hashlib.scrypt(password.encode(), salt=bytes.fromhex(salt), n=16384, r=8, p=1).hex()
@@ -32,6 +32,7 @@ class Accounts:
             CREATE TABLE IF NOT EXISTS members(user TEXT NOT NULL,tenant TEXT NOT NULL,role TEXT NOT NULL,PRIMARY KEY(user,tenant));
             CREATE TABLE IF NOT EXISTS sessions(digest TEXT PRIMARY KEY,user TEXT NOT NULL,tenant TEXT NOT NULL,csrf TEXT NOT NULL,expires REAL NOT NULL);
             CREATE TABLE IF NOT EXISTS attempts(key TEXT PRIMARY KEY,count INTEGER NOT NULL,expires REAL NOT NULL);
+            CREATE TABLE IF NOT EXISTS personal_profiles(user TEXT PRIMARY KEY,data TEXT NOT NULL);
             CREATE TABLE IF NOT EXISTS modules(tenant TEXT PRIMARY KEY,enabled TEXT NOT NULL);
             CREATE TABLE IF NOT EXISTS invitations(digest TEXT PRIMARY KEY,tenant TEXT NOT NULL,email TEXT NOT NULL,role TEXT NOT NULL,expires REAL NOT NULL);
             ''')
@@ -131,19 +132,48 @@ class Accounts:
 
     def modules(self,tid):
         import json
+        import profiles
+        config=profiles.current(self.store(tid))
+        if config['applied']:return config['data']['modules']
         with self.db() as c:
             row=c.execute('SELECT enabled FROM modules WHERE tenant=?',(tid,)).fetchone()
             return [key for key in json.loads(row[0]) if key in MODULES] if row else list(MODULES)
+
+    def personal(self,user):
+        import json
+        with self.db() as c:
+            row=c.execute('SELECT data FROM personal_profiles WHERE user=?',(user,)).fetchone()
+            return json.loads(row[0]) if row else {'name':'','phone':'','timezone':'Europe/Paris'}
 
     def details(self,s):
         with self.db() as c:
             spaces=[dict(r) for r in c.execute('SELECT t.id,t.name,m.role FROM tenants t JOIN members m ON t.id=m.tenant WHERE m.user=?',(s['user'],))]
             members=[dict(r) for r in c.execute('SELECT u.id,u.email,m.role FROM users u JOIN members m ON u.id=m.user WHERE m.tenant=?',(s['tenant'],))] if s['role']=='owner' else []
-        return dict(email=s['email'],company=s['name'],role=s['role'],spaces=spaces,members=members,modules=self.modules(s['tenant']))
+        return dict(email=s['email'],company=s['name'],role=s['role'],spaces=spaces,members=members,modules=self.modules(s['tenant']),personal=self.personal(s['user']))
 
     def action(self,s,path,x):
         with self.db() as c:
-            if path=='logout':
+            if path.startswith('profession-'):
+                if s['role']!='owner':raise Problem('Configuration réservée au propriétaire.')
+                import profiles
+                store=self.store(s['tenant'],s['name'],s['email'])
+                if path=='profession-preview':return profiles.preview(store,x['data'],self.modules(s['tenant']))
+                if path=='profession-draft':return profiles.save_draft(store,x)
+                if path in ('profession-restore','profession-apply'):
+                    result=profiles.restore(store,x['revision'],x['version']) if path=='profession-restore' else profiles.apply(store,x['data'],x['version'])
+                    with store.db() as business:business.execute('DELETE FROM profession_draft WHERE id=1')
+                    name=result['data']['identity']['name']
+                    if name:c.execute('UPDATE tenants SET name=? WHERE id=?',(name,s['tenant']))
+                    return result
+                raise Problem('Action inconnue.')
+            elif path=='personal':
+                import profiles,json
+                from zoneinfo import ZoneInfo,ZoneInfoNotFoundError
+                values={k:profiles.short(x.get(k,''),k,200) for k in ('name','phone','timezone')}
+                try:ZoneInfo(values['timezone'])
+                except (ValueError,ZoneInfoNotFoundError):raise Problem('Fuseau horaire invalide.')
+                c.execute('INSERT INTO personal_profiles VALUES(?,?) ON CONFLICT(user) DO UPDATE SET data=excluded.data',(s['user'],json.dumps(values)))
+            elif path=='logout':
                 c.execute('DELETE FROM sessions WHERE digest=?',(s['digest'],))
             elif path=='password':
                 validate_password(x.get('password'))
@@ -169,7 +199,11 @@ class Accounts:
                     import json
                     enabled=x.get('enabled')
                     if not isinstance(enabled,list) or any(not isinstance(k,str) or k not in MODULES for k in enabled):raise Problem('Modules invalides.')
-                    c.execute('INSERT INTO modules VALUES(?,?) ON CONFLICT(tenant) DO UPDATE SET enabled=excluded.enabled',(s['tenant'],json.dumps(sorted(set(enabled)))))
+                    import profiles
+                    store=self.store(s['tenant']);config=profiles.current(store)
+                    if config['applied']:
+                        data=config['data'];data['modules']=list(dict.fromkeys(enabled));profiles.apply(store,data,config['version'])
+                    else:c.execute('INSERT INTO modules VALUES(?,?) ON CONFLICT(tenant) DO UPDATE SET enabled=excluded.enabled',(s['tenant'],json.dumps(sorted(set(enabled)))))
                 elif path=='rename':
                     name=x.get('name','')
                     if not isinstance(name,str) or not 1<=len(name.strip())<=120: raise Problem('Nom invalide.')

@@ -1,5 +1,7 @@
 # Gestrivo — SaaS de gestion par Devma Digital Studio
 
+**Nouvelle livraison métier :** assistant de configuration, 16 profils représentatifs, catalogue recherchable, champs et processus par activité, particuliers et organismes, paramètres accessibles depuis le profil. Fonctionnement livré et limites : **[METIERS.md](METIERS.md)**.
+
 **Gestrivo**, conçu par **Devma Digital Studio**, vise le domaine `gestrivo.devma.fr` sur Hostinger. Préparation du déploiement : [HOSTINGER.md](HOSTINGER.md).
 
 Le mode SaaS ajoute comptes, entreprises isolées, collaborateurs, modules activables, projets, tâches, dépenses et catalogue de prestations. **Démarrer : `Demarrer-SaaS.command`**, puis créer votre compte sur http://127.0.0.1:8767/login. Guide de lancement, droits, déploiement et limites : **[SAAS.md](SAAS.md)**. La version est un pilote ; les abonnements payants et la facturation ne sont pas encore implémentés.

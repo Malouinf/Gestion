@@ -18,6 +18,10 @@ SAAS_REGISTRATION=open .venv/bin/python saas_wsgi.py
 
 Les comptes sont stockés dans `data/saas/accounts.sqlite3`. Chaque entreprise possède une base `data/saas/tenants/<identifiant aléatoire>/crm.sqlite3`. Les prospects historiques de `prospects.json` et la base locale d’origine ne sont pas importés. Une entreprise neuve commence vide et utilise son propre nom et son propre email.
 
+## Configuration par métier
+
+Voir **[METIERS.md](METIERS.md)** pour le moteur de profils, les champs, processus, activités secondaires, paramètres personnels et limites de cette livraison. Le profil en haut ouvre désormais les paramètres du compte.
+
 ## Fonctionnement
 
 - Comptes : mots de passe dérivés avec scrypt et sel aléatoire ; sessions aléatoires conservées sous forme de condensat, durée maximale de douze heures ; cookies HttpOnly et SameSite=Lax, Secure sous HTTPS ; protection CSRF et contrôle strict de l’origine et de l’hôte.
@@ -72,7 +76,7 @@ Les comptes, équipes, espaces isolés, modules et outils de pilotage sont impl�
 
 - Abonnements payants, essai commercial, facturation de l’abonnement et portail de résiliation : non implémentés. Aucun tarif ni compte Stripe n’a été inventé et aucun client ne peut être débité par cette version.
 - La facturation des clients des entrepreneurs, les avoirs, paiements, rapprochements bancaires, déclarations et facturation électronique ne sont pas implémentés. Le module existant produit des devis, pas des factures.
-- Les devis et le simulateur proviennent d’une activité de prestations web B2B française. Les conditions communes se modifient par entreprise. La TVA, les clauses et les cas pris en charge ne sont pas universels : ne pas les présenter comme des modèles validés pour tous les métiers ou pays. Le nouveau catalogue est généraliste ; les modèles de devis web restent des exemples explicites.
+- Le simulateur SaaS est généraliste et les conditions des nouveaux devis sont séparées par métier. La préparation de brouillons pour particuliers est disponible ; l’émission conserve les restrictions du module existant. TVA, annexes B2C et cas sectoriels ne sont pas universels : voir METIERS.md.
 - Le portail client historique est bloqué en mode SaaS : ses URLs locales, son identité et son déploiement Hostinger ne conviennent pas à plusieurs entreprises. Il faut un portail public avec routage des entreprises et ses propres contrôles avant activation.
 - L’export Brevo reste un dossier de données à vérifier, pas un connecteur ni une liste directement importable. La lecture de la boîte se fait dans le webmail du fournisseur ; Gestrivo gère l’envoi SMTP et son journal. Aucun assistant ou traitement par conversation n’est intégré.
 - Pas de validation automatique d’email, récupération de mot de passe par email, MFA, politique de rétention automatisée, journal d’administration complet ni supervision de disponibilité. Configurer le support, les mentions, les contrats et les traitements de données du service avant lancement commercial.
@@ -81,6 +85,6 @@ Les comptes, équipes, espaces isolés, modules et outils de pilotage sont impl�
 
 ## Vérification réalisée
 
-Commande : `.venv/bin/python -m unittest discover -s tests -q`. **98 tests passent**, dont isolation entre entreprises, lecture et écriture HTTP, rôles, invitations, sessions, révocation, conflits, montants au centime, passerelle WSGI, modules désactivés et régressions du CRM/devis existant. Les tests n’envoient aucun email réel et utilisent des bases temporaires.
+Commande : `.venv/bin/python -m unittest discover -s tests -q`. **116 tests passent**, dont isolation entre entreprises, lecture et écriture HTTP, rôles, invitations, sessions, révocation, conflits, montants au centime, passerelle WSGI, modules désactivés et régressions du CRM/devis existant. Les tests n’envoient aucun email réel et utilisent des bases temporaires.
 
 Contrôles navigateur sur une base fictive séparée : inscription, tableau de bord initial vide, création persistante d’un projet, page équipe/modules, absence d’erreurs console relevées et page de compte à 390 px sans débordement horizontal. Les captures locales dans `output/qa` sont exclues du dépôt et ne contiennent que des données fictives.

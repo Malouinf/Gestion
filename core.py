@@ -93,16 +93,17 @@ class Store:
             # Allocate within the same transaction as validation; failed forms leave no row.
             row=c.execute("INSERT INTO prospects(data) VALUES('{}')")
             p=dict.fromkeys(['entreprise','metier','zone','site','telephone','interlocuteur','source','observation','offre','angle','verification','priorite','email','email_source','email_checked','permission','permission_note','contact_verifie','rdv','devis','montant','date_action'],'')
-            p.update(id=row.lastrowid,statut='À qualifier',opposition=False,replied=False,bounced=False,historique=[],prochaine_action='Qualifier le besoin et vérifier les coordonnées avant tout contact')
+            p.update(customer_kind='company',id=row.lastrowid,statut='À qualifier',opposition=False,replied=False,bounced=False,historique=[],prochaine_action='Qualifier le besoin et vérifier les coordonnées avant tout contact')
             c.execute('UPDATE prospects SET data=? WHERE id=?',(json.dumps(p,ensure_ascii=False),p['id']))
             return self.save_prospect(p['id'],x)
     def save_prospect(self,id,x):
         with self.db() as c:
             p=self.get(id)
-            for key in ['entreprise','metier','zone','site','telephone','interlocuteur','source','observation','offre','angle','verification','priorite','email','email_source','email_checked','permission','permission_note','brevo_origin','brevo_consent_date','statut','prochaine_action','date_action','rdv','devis','montant','contact_verifie']:
+            for key in ['customer_kind','entreprise','metier','zone','site','telephone','interlocuteur','source','observation','offre','angle','verification','priorite','email','email_source','email_checked','permission','permission_note','brevo_origin','brevo_consent_date','statut','prochaine_action','date_action','rdv','devis','montant','contact_verifie']:
                 if key in x:
                     if not isinstance(x[key],str) or len(x[key])>2000:raise Problem('Champ invalide.')
                     p[key]=x[key].strip()
+            if p.get('customer_kind','company') not in ('individual','company','association','public','other'):raise Problem('Type de contact invalide.')
             if not p['entreprise'] or len(p['entreprise'])>200 or any(ch in p['entreprise'] for ch in '\r\n'):raise Problem('Renseignez un nom d’entreprise sur une ligne (200 caractères maximum).')
             for key,label in [('site','Le site'),('source','La source de l’observation')]:
                 value=p.get(key,'')

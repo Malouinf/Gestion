@@ -59,9 +59,10 @@ class SaaSHandler(Handler):
         path=urlsplit(self.path).path
         if not self.allowed():return self.output(403,{'error':'Hôte refusé.'})
         if path=='/healthz':return self.output(200,{'status':'ok'})
-        if path in ('/login','/account','/operations','/operations.js','/saas.js','/saas.css'):
-            if path in ('/account','/operations') and not self.session():return self.redirect('/login')
-            name,ctype={'/login':('saas.html','text/html; charset=utf-8'),'/account':('account.html','text/html; charset=utf-8'),'/operations':('operations.html','text/html; charset=utf-8'),'/operations.js':('operations.js','text/javascript; charset=utf-8'),'/saas.js':('saas.js','text/javascript; charset=utf-8'),'/saas.css':('saas.css','text/css; charset=utf-8')}[path]
+        if path in ('/login','/account','/setup','/setup.js','/fields.js','/operations','/operations.js','/saas.js','/saas.css'):
+            if path in ('/account','/setup','/operations') and not self.session():return self.redirect('/login')
+            if path=='/setup' and self.session()['role']!='owner':return self.redirect('/account')
+            name,ctype={'/login':('saas.html','text/html; charset=utf-8'),'/account':('account.html','text/html; charset=utf-8'),'/setup':('setup.html','text/html; charset=utf-8'),'/setup.js':('setup.js','text/javascript; charset=utf-8'),'/fields.js':('fields.js','text/javascript; charset=utf-8'),'/operations':('operations.html','text/html; charset=utf-8'),'/operations.js':('operations.js','text/javascript; charset=utf-8'),'/saas.js':('saas.js','text/javascript; charset=utf-8'),'/saas.css':('saas.css','text/css; charset=utf-8')}[path]
             return self.output(200,(ROOT/'web'/name).read_bytes(),ctype)
         if path.startswith('/fiche-client'):return self.output(404,{'error':'Portail public non configuré pour cet espace.'})
         s=self.session()
@@ -69,21 +70,47 @@ class SaaSHandler(Handler):
             if not s:
                 if path=='/':return self.redirect('/login')
                 return self.output(401,{'error':'Connectez-vous pour accéder à votre espace.'})
-            if path=='/api/session':return self.output(200,{'token':s['csrf'],'saas':True,'role':s['role'],'company':s['name'],'modules':self.gateway.accounts.modules(s['tenant'])})
+            if path=='/api/session':return self.output(200,{'token':s['csrf'],'saas':True,'role':s['role'],'company':s['name'],'modules':self.gateway.accounts.modules(s['tenant']),'personal':self.gateway.accounts.personal(s['user'])})
+            if path in ('/api/professions','/api/profession'):
+                if not self.auth():return self.output(403,{'error':'Session invalide.'})
+                import profiles
+                from urllib.parse import parse_qs
+                query=parse_qs(urlsplit(self.path).query)
+                if path=='/api/professions':
+                    if query.get('id'):return self.output(200,profiles.profile(query['id'][0]))
+                    rows=profiles.search(query.get('q',[''])[0],query.get('sector',[''])[0])
+                    return self.output(200,{'total':len(rows),'results':[{k:p[k] for k in ('id','name','sector','families','coverage','description')} for p in rows[:40]]})
+                if s['role']!='owner':return self.output(403,{'error':'Configuration réservée au propriétaire.'})
+                return self.output(200,profiles.settings(self.gateway.accounts.store(s['tenant'],s['name'],s['email'])))
+            if path=='/api/operations/pdf':
+                if not self.auth():return self.output(403,{'error':'Session invalide.'})
+                try:
+                    from urllib.parse import parse_qs
+                    from operation_document import pdf
+                    body=pdf(self.gateway.accounts.store(s['tenant']),parse_qs(urlsplit(self.path).query).get('id',[''])[0],s['role'])
+                    return self.output(200,body,'application/pdf','gestrivo-fiche-interne.pdf')
+                except (ValueError,KeyError):return self.output(404,{'error':'Dossier introuvable.'})
             if path=='/api/operations':
                 if not self.auth():return self.output(403,{'error':'Session invalide.'})
                 import operations
-                return self.output(200,operations.listing(self.gateway.accounts.store(s['tenant'],s['name'],s['email'])))
+                return self.output(200,operations.listing(self.gateway.accounts.store(s['tenant'],s['name'],s['email']),s['role']))
             if path=='/api/account':
                 if not self.auth():return self.output(403,{'error':'Session invalide.'})
                 return self.output(200,self.gateway.accounts.details(s))
             if path in ('/api/backup','/api/export') and s['role']!='owner':return self.output(403,{'error':'Export réservé au propriétaire.'})
             if path=='/api/quotes/pdf' and 'quotes' not in self.gateway.accounts.modules(s['tenant']):return self.output(403,{'error':'Module Devis désactivé.'})
             self.bind_store(s)
-            if path=='/api/state':
+            if path in ('/api/state','/api/export'):
                 if not self.auth():return self.output(403,{'error':'Session invalide.'})
                 state=self.server.store.snapshot();state.pop('requests',None);state['settings'].pop('chat_mail',None);state['saas']={'modules':self.gateway.accounts.modules(s['tenant']),'role':s['role']}
                 import operations
+                import profiles
+                config=profiles.current(self.server.store);state['profession']={'applied':config['applied'],'effective':profiles.for_role(profiles.effective(config),s['role'])}
+                from estimates import generic_catalog
+                state['estimate_catalog']=generic_catalog()
+                if config['applied'] and config['profile_id']!='web_agency':state['quote_templates']=[dict(key='custom',label='Devis sur mesure pour mon activité')]
+                state['operations_summary']=operations.listing(self.server.store,s['role'])['summary']
+                if path=='/api/export':state['operations']=operations.listing(self.server.store,s['role'])['records'];state['profession_configuration']=config
                 state['service_catalog']=[r for r in operations.listing(self.server.store)['records'] if r['kind']=='offers' and r['data']['status']=='active']
                 return self.output(200,state)
         return super().do_GET()
@@ -96,7 +123,7 @@ class SaaSHandler(Handler):
             try:
                 if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.output(415,{'error':'JSON requis.'})
                 length=int(self.headers.get('Content-Length',0))
-                if not 0<length<=16000:raise Problem('Taille de requête invalide.')
+                if not 0<length<=100000:raise Problem('Taille de requête invalide.')
                 x=json.loads(self.rfile.read(length))
                 if not isinstance(x,dict):raise Problem('Objet JSON attendu.')
                 accounts=self.gateway.accounts
@@ -115,6 +142,7 @@ class SaaSHandler(Handler):
                 if not s:return self.output(401,{'error':'Connexion requise.'})
                 if not self.auth():return self.output(403,{'error':'Session invalide.'})
                 action=path.rsplit('/',1)[1]
+                if (action.startswith('profession-') or action in ('invite','member','rename','modules')) and s['role']!='owner':return self.output(403,{'error':'Action réservée au propriétaire.'})
                 if action=='password':accounts.limit('password:'+s['user'])
                 result=accounts.action(s,action,x)
                 if action in ('logout','password'):self.set_cookie('',0)
@@ -126,7 +154,7 @@ class SaaSHandler(Handler):
         if not self.auth():return self.output(403,{'error':'Session invalide.'})
         if path=='/api/request':return self.output(404,{'error':'Fonction indisponible.'})
         enabled=self.gateway.accounts.modules(s['tenant'])
-        module_routes={'/api/quotes/':'quotes','/api/business':'quotes','/api/estimate':'estimator','/api/estimates/':'estimator','/api/drafts/':'campaigns','/api/draft':'campaigns','/api/preview':'campaigns','/api/send':'campaigns','/api/cancel':'campaigns','/api/handoff':'campaigns'}
+        module_routes={'/api/import':'prospects','/api/clients/':'clients','/api/prospect':'prospects','/api/quotes/':'quotes','/api/business':'quotes','/api/estimate':'estimator','/api/estimates/':'estimator','/api/drafts/':'campaigns','/api/draft':'campaigns','/api/preview':'campaigns','/api/send':'campaigns','/api/cancel':'campaigns','/api/handoff':'campaigns'}
         if any(path.startswith(prefix) and module not in enabled for prefix,module in module_routes.items()):return self.output(403,{'error':'Ce module est désactivé pour votre entreprise.'})
         if path in ('/api/operations/save','/api/operations/delete'):
             if s['role']=='viewer':return self.output(403,{'error':'Accès en lecture seule.'})
@@ -140,8 +168,9 @@ class SaaSHandler(Handler):
                 if x.get('kind') in ('expenses','offers') and s['role']!='owner':return self.output(403,{'error':'Gestion réservée au propriétaire.'})
                 import operations
                 store=self.gateway.accounts.store(s['tenant'],s['name'],s['email'])
-                return self.output(200,operations.save(store,x) if path.endswith('/save') else operations.remove(store,x))
-            except (ValueError,TypeError,KeyError):return self.output(400,{'error':'Fiche invalide ou modifiée par un collaborateur. Actualisez et vérifiez les champs.'})
+                return self.output(200,operations.save(store,x,s['role']) if path.endswith('/save') else operations.remove(store,x))
+            except (ValueError,TypeError,KeyError) as e:return self.output(400,{'error':str(e)[:300]})
+        if (path.startswith('/api/smtp/') or path=='/api/settings') and not any(m in enabled for m in ('messages','campaigns')):return self.output(403,{'error':'Module Messagerie ou Campagnes requis.'})
         readonly={'/api/quotes/get','/api/quotes/calculate','/api/estimate'}
         owner={'/api/settings','/api/business','/api/import','/api/smtp/connect','/api/smtp/disconnect','/api/quotes/conditions','/api/handoff','/api/handoff/review'}
         if (s['role']=='viewer' and path not in readonly) or (s['role']!='owner' and path in owner):return self.output(403,{'error':'Vos droits ne permettent pas cette action.'})
