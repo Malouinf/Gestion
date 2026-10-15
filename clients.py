@@ -73,6 +73,7 @@ def remove(s,id,version):
  return {'ok':True}
 def restore(s,id):
  with s.db() as c:
+  if not c.in_transaction:c.execute('BEGIN IMMEDIATE')
   q=get(s,id,True)
   if q['deleted_at']:c.execute('UPDATE clients SET deleted_at=NULL,updated=?,version=version+1 WHERE id=?',(stamp(),id));record(c,id,'restored')
  return get(s,id)
@@ -197,6 +198,7 @@ def sync(s):
   if not isinstance(row,dict):raise ValueError('Réponse client invalide.')
   data=clean(row.get('data'),True)
   with s.db() as c:
+   if not c.in_transaction:c.execute('BEGIN IMMEDIATE')
    q=c.execute("SELECT * FROM client_invites WHERE id=? AND mode='remote'",(row.get('invite'),)).fetchone()
    if not q:raise ValueError('Réponse reçue pour une invitation locale inconnue.')
    if not re.fullmatch('[a-f0-9]{32}',str(row.get('id',''))):raise ValueError('Référence de réponse invalide.')

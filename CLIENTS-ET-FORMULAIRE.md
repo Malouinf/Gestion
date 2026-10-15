@@ -74,7 +74,7 @@ Le ZIP est une archive de transport à conserver en privé : il contient la clé
 7. Vérifier que le fichier privé et les fichiers de données ne sont pas téléchargeables, et que les règles existantes du site ne remplacent pas le formulaire par une page HTML. Vérifier la transmission de l’en-tête Authorization par l’hébergement ; en cas d’échec, corriger la configuration sans rendre l’API d’administration publique.
 8. Dans les tâches Cron de hPanel, choisir PHP et le **chemin absolu réel** de `devma-client-private/purge.php`, une fois par jour. Tester le script avant planification et vérifier sa sortie. Ne pas utiliser un chemin d’exemple comme s’il s’agissait du chemin de votre compte.
 
-La publication du seul formulaire nécessite votre instruction explicite, conformément à votre demande initiale. Le dashboard reste sur le Mac. L’hébergement réel n’a pas encore été inspecté ni validé par un test de connexion.
+Vous avez autorisé le 15 octobre 2026 la publication du seul formulaire. La connexion hPanel a ensuite été reportée par votre réponse « Je le ferai plus tard » : aucun dépôt n’a été effectué. Le dashboard reste sur le Mac. Le nom fourni est « Devma », sans identité légale complète recoupée à ce stade. Voir ETAT-PUBLICATION-FORMULAIRE.md pour reprendre sans redemander l’accord déjà reçu. Les capacités de l’hébergement restent à inspecter et à valider par un test de connexion.
 
 ## Données et information des clients
 
@@ -85,7 +85,7 @@ Avant ouverture réelle, vérifier cette information dans votre situation : nom 
 ## Vérifications réalisées
 
 - 86 tests Python passent, dont création/modification persistantes, versions, corbeille, restauration, import idempotent d’un prospect gagné, secret absent des exports, contrôle de session et origine, mauvais code, expiration, révocation, limitation des essais et réponse unique entre deux connexions SQLite.
-- 19 contrôles PHP passent avec PHP 8.3 dans le moteur temporaire WordPress Playground : configuration privée, authentification d’administration, HTTPS, origine, code, champs interdits, taille Unicode, usage unique, récupération, acquittement, révocation et plafonds d’essais. Ce test exécute le fichier PHP ; il ne valide pas à lui seul Apache/LiteSpeed, les droits du compte Hostinger ou sa configuration réelle.
+- 21 contrôles PHP passent avec PHP 8.3 dans le moteur temporaire WordPress Playground : configuration privée, authentification d’administration, HTTPS, origine, code, champs interdits, taille Unicode, usage unique, récupération, acquittement, révocation et plafonds d’essais. Ce test exécute le fichier PHP ; il ne valide pas à lui seul Apache/LiteSpeed, les droits du compte Hostinger ou sa configuration réelle.
 - Parcours navigateur sur copie de la base réelle : ajout, modification, code incorrect/correct, réponse, comparaison, validation, suppression, restauration. Affichage ordinateur et téléphone, sans fiche fictive dans la base réelle. Les captures de preuve montrent explicitement une fiche TEST.
 
 Tests reproductibles : `python3 -m unittest discover -s tests -v`. Le contrôle PHP supplémentaire est `tests/test_portal_php.mjs` ; fournir `@php-wasm/node` et `@php-wasm/universal` 3.1.58 dans un environnement de test et, si nécessaire, indiquer leur dossier node_modules avec `DEVMA_PHP_MODULES`. Aucune dépendance Node/PHP supplémentaire n’est nécessaire au CRM Python en production.

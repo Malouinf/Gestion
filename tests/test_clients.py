@@ -90,7 +90,7 @@ class ClientTests(unittest.TestCase):
  def test_bundle_private_config_and_no_secret_export(self):
   blob=C.prepare_bundle(self.s,'https://devma.fr/fiche-client','Identité fictive QA',True)
   with zipfile.ZipFile(io.BytesIO(blob)) as z:
-   self.assertIn('devma-client-private/config.php',z.namelist());self.assertIn('public_html/fiche-client/api.php',z.namelist());self.assertFalse(any('/config.php' in n and n.startswith('public_html/') for n in z.namelist()))
+   self.assertIn('devma-client-private/config.php',z.namelist());self.assertIn('devma-client-private/purge.php',z.namelist());self.assertIn('public_html/fiche-client/api.php',z.namelist());self.assertFalse(any('/config.php' in n and n.startswith('public_html/') for n in z.namelist()))
   cfg=C.private_config(self.s);self.assertEqual(C.config_path(self.s).stat().st_mode&0o777,0o600);self.assertNotIn(cfg['key'],json.dumps(self.s.snapshot()));self.assertNotIn(cfg['key'].encode(),self.s.backup())
  def test_bundle_refuses_unknown_identity_or_other_hosts(self):
   for url in ['http://devma.fr/fiche-client','https://devma.fr.evil.org/fiche-client','https://evil.org/fiche-client','https://devma.fr:999/fiche-client','https://devma.fr/fiche-client?q=1','https://user:pass@devma.fr/fiche-client']:

@@ -38,4 +38,9 @@ const locked='B'.repeat(32);await create(locked,code);for(let i=0;i<5;i++)await 
 const revoked='C'.repeat(32);await create(revoked,code);await call('revoke',{id:revoked},true);check((await call('check',{id:revoked,code})).status,400,'revoked');
 const iplimit='D'.repeat(32);await create(iplimit,code);let last;for(let i=0;i<31;i++)last=await call('check',{id:iplimit,code},false,{REMOTE_ADDR:'192.0.2.2'});check(last.status,429,'IP limit');
 const exp='E'.repeat(32);check((await create(exp,code,Math.floor(Date.now()/1000)-1)).status,503,'expired invitation refused at creation');
+const cli=new PHP(await loadNodeRuntime('8.3',{emscriptenOptions:{processId:2}}));cli.mkdir('/private');
+cli.writeFile('/private/purge.php',await fs.readFile(root+'/hostinger-private/purge.php'));
+const now=Math.floor(Date.now()/1000);cli.writeFile('/private/intake-store.json',JSON.stringify({rates:{old:{started:now-901}},submissions:{old:{created:now-31*86400},keep:{created:now}},invites:{old:{expires:now-31*86400},keep:{expires:now}}}));
+const result=await cli.cli(['php','-r',`require '/private/purge.php'; $s=json_decode(file_get_contents('/private/intake-store.json'),true); if(count($s['rates'])===0&&count($s['submissions'])===1&&count($s['invites'])===1)echo 'PURGE_OK'; else exit(1);`]);
+check(await result.exitCode,0,'purge exit');check((await result.stdoutText).includes('PURGE_OK'),true,'purge retention');
 console.log(JSON.stringify({php:'8.3 WASM',checks,passed:true}));php.exit();

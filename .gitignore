@@ -14,3 +14,7 @@ tmp/
 *.db
 hostinger-private/config.php
 hostinger-private/state.json
+client-portal-secret.json
+config.php
+*.log
+*.zip
