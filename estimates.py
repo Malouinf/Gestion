@@ -1,5 +1,5 @@
 """Internal, editable Devma pricing assumptions. Never a market quote or invoice."""
-from decimal import Decimal,InvalidOperation,ROUND_CEILING
+from decimal import Decimal,InvalidOperation,ROUND_CEILING,ROUND_HALF_UP
 
 VERSION='devma-2026-10-v1'
 PROJECTS={
@@ -21,6 +21,7 @@ def catalog():return dict(version=VERSION,projects=PROJECTS,options=OPTIONS,defa
 
 def calculate(x):
  if not isinstance(x,dict):raise ValueError('Paramètres de simulation attendus.')
+ if x.get('mode')=='generic':return generic_calculate(x)
  c={**DEFAULT,**x};kind=c['project'];features=c['features'];extra=c['extra_pages']
  if not isinstance(kind,str) or kind not in PROJECTS:raise ValueError('Type de projet inconnu.')
  if isinstance(extra,bool) or not isinstance(extra,int) or not 0<=extra<=50:raise ValueError('Choisissez de 0 à 50 pages supplémentaires.')
@@ -43,3 +44,24 @@ def calculate(x):
  prices=[int(((Decimal(h)*values['hourly_rate']+values['direct_costs'])/10).to_integral_value(rounding=ROUND_CEILING)*10) for h in hours]
  config=dict(project=kind,extra_pages=extra,features=features[:],**{k:float(v) for k,v in values.items()})
  return dict(version=VERSION,config=config,label=PROJECTS[kind]['label'],scope=PROJECTS[kind]['scope'],included_pages=PROJECTS[kind]['pages'],hours_min=hours[0],hours_max=hours[1],price_min=prices[0],price_max=prices[1],maintenance_monthly=float(values['maintenance']),currency='EUR',tax='HT',lines=lines,notice='Estimation indicative selon le périmètre saisi ; ce n’est pas un devis. Hébergement, domaine, licences et abonnements tiers exclus sauf coûts saisis. Aucun besoin client n’est présumé.')
+
+GENERIC_DEFAULT=dict(mode='generic',label='Prestation',scope='',min_hours=0,max_hours=0,hourly_rate=0,direct_costs=0,maintenance=0,quantity=1,unit_price=0,unit='unité',markup_percent=0)
+def generic_catalog():return dict(mode='generic',defaults=GENERIC_DEFAULT)
+def generic_calculate(x):
+ c={**GENERIC_DEFAULT,**x};numbers={}
+ for k in ['min_hours','max_hours','hourly_rate','direct_costs','maintenance','quantity','unit_price','markup_percent']:
+  try:
+   if isinstance(c[k],bool):raise InvalidOperation
+   n=Decimal(str(c[k]))
+   if not n.is_finite() or not 0<=n<=1000000 or n.as_tuple().exponent < -2:raise InvalidOperation
+   numbers[k]=n
+  except (InvalidOperation,TypeError,ValueError):raise ValueError('Nombre invalide : '+k)
+ if numbers['max_hours']<numbers['min_hours']:raise ValueError('Le temps maximum doit être supérieur ou égal au minimum.')
+ for k,limit in [('label',200),('scope',3000),('unit',40)]:
+  if not isinstance(c[k],str) or len(c[k])>limit:raise ValueError('Texte de simulation invalide.')
+ if not c['label'].strip() or not c['unit'].strip():raise ValueError('Intitulé et unité obligatoires.')
+ costs=numbers['direct_costs']+numbers['quantity']*numbers['unit_price'];factor=1+numbers['markup_percent']/100
+ prices=[((numbers[k]*numbers['hourly_rate']+costs)*factor).quantize(Decimal('.01'),rounding=ROUND_HALF_UP) for k in ('min_hours','max_hours')]
+ if prices[1]>100000000:raise ValueError('Estimation trop élevée.')
+ config={**{k:float(v) for k,v in numbers.items()},'mode':'generic','label':c['label'].strip(),'scope':c['scope'].strip(),'unit':c['unit'].strip()}
+ return dict(version='gestrivo-generic-v1',config=config,label=config['label'],scope=config['scope'],hours_min=float(numbers['min_hours']),hours_max=float(numbers['max_hours']),price_min=float(prices[0]),price_max=float(prices[1]),maintenance_monthly=float(numbers['maintenance']),currency='EUR',tax='HT',included_pages=0,lines=[],notice='Estimation indicative d’après vos temps, quantités et coûts. La majoration est un coefficient sur le prix de base, pas une marge réelle. Le montant récurrent reste séparé. Aucun tarif de marché ni revenu encaissé n’est présumé.')

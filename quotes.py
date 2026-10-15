@@ -84,20 +84,29 @@ COMMON_CONDITIONS={
  'third_party': 'Le prestataire conserve son dépôt, son historique, ses fichiers de développement et son code source original non public ; leur remise et les accès techniques qui les exposeraient sont exclus de la livraison. Le client reçoit les accès fonctionnels, la documentation d’utilisation et les exports de ses contenus ou données prévus au devis. Les composants tiers, logiciels libres, contenus du client et éléments non protégeables ne deviennent pas la propriété du prestataire ; leurs licences et droits demeurent applicables et sont inventoriés. Toute obligation de mise à disposition de sources imposée par une licence tierce ou une disposition légale impérative prévaut sur cette exclusion. Les fichiers HTML, CSS et JavaScript transmis au navigateur restent techniquement consultables : cette visibilité ne vaut pas remise du dépôt privé ni autorisation d’un usage hors licence. Les modalités d’hébergement, d’accès et de sortie doivent être compatibles avec ces engagements.',
  'maintenance': 'Aucune maintenance récurrente, astreinte, surveillance permanente, prestation d’hébergement ou renouvellement tiers n’est inclus dans le prix du projet, sauf ligne et annexe expresses. Les non-conformités au périmètre signalées dans les trente jours suivant la réception sont corrigées sans supplément, sans limitation des garanties légales applicables. Les évolutions, interventions ultérieures et forfaits de maintenance facultatifs font l’objet d’un accord distinct précisant prix, durée, tâches, temps inclus, support et résiliation. Aucun abonnement n’est activé automatiquement.',
  'additional_terms': 'Aucune autre condition particulière convenue à ce stade. Toute dérogation à ces conditions ou modification du périmètre doit être décrite et acceptée par écrit par les parties. Aucune utilisation du nom, du logo ou du projet du client en portfolio n’est autorisée sans son accord écrit distinct.'}
-DEFAULTS=dict(title='Création de site sur mesure',client_kind='b2b',conclusion_mode='',context_confirmed=False,project_terms_confirmed=False,vat_mode='',valid_until='',discount_percent='0',advance_percent='40',payment_days=15,
+DEFAULTS=dict(document_scope='web',title='Création de site sur mesure',client_kind='b2b',conclusion_mode='',context_confirmed=False,project_terms_confirmed=False,vat_mode='',valid_until='',discount_percent='0',advance_percent='40',payment_days=15,
  scope='',deliverables='',delivery='Délai à convenir après cadrage.',ip_assets='',data_processing='assess',dpa_terms='',**COMMON_CONDITIONS)
 
 def common_conditions(store):
- saved=store.settings().get('quote_conditions',{})
- return dict(values={**COMMON_CONDITIONS,**{k:v for k,v in saved.get('values',{}).items() if k in COMMON_CONDITIONS}},version=saved.get('version',1),updated_at=saved.get('updated_at'))
+ base=COMMON_CONDITIONS
+ import profiles
+ config=profiles.current(store)
+ if config['applied'] and config['profile_id']!='web_agency':base={key:'À compléter : conditions propres à votre activité pour '+key+'.' for key in COMMON_CONDITIONS}
+ saved=store.settings().get('quote_conditions_by_profile',{}).get(config['profile_id'],{}) if config['applied'] else store.settings().get('quote_conditions',{})
+ if config['applied'] and config['profile_id']=='web_agency' and not saved:saved=store.settings().get('quote_conditions',{})
+ return dict(values={**base,**{k:v for k,v in saved.get('values',{}).items() if k in COMMON_CONDITIONS}},version=saved.get('version',1),updated_at=saved.get('updated_at'))
 def save_common_conditions(store,values,expected_version):
  if not isinstance(values,dict) or set(values)!=set(COMMON_CONDITIONS):raise ValueError('Renseigner toutes les conditions communes attendues.')
  clean={k:text(values[k]) for k in COMMON_CONDITIONS}
  if any(not v or re.search(r'\[.*?\]|à compléter|à définir|à convenir',v,re.I) for v in clean.values()):raise ValueError('Les conditions communes doivent être complètes, sans champ à compléter.')
  with store.db() as c:
-  c.execute('BEGIN IMMEDIATE');settings=json.loads(c.execute('SELECT data FROM settings WHERE id=1').fetchone()[0]);saved=settings.get('quote_conditions',{})
+  c.execute('BEGIN IMMEDIATE');settings=json.loads(c.execute('SELECT data FROM settings WHERE id=1').fetchone()[0]);import profiles
+  config=profiles.current(store);saved=common_conditions(store)
   if type(expected_version) is not int or expected_version!=saved.get('version',1):raise ValueError('Les conditions communes ont changé. Fermer puis rouvrir avant de modifier.')
-  settings['quote_conditions']=dict(values=clean,version=expected_version+1,updated_at=stamp());c.execute('UPDATE settings SET data=? WHERE id=1',(json.dumps(settings,ensure_ascii=False),))
+  entry=dict(values=clean,version=expected_version+1,updated_at=stamp())
+  if config['applied']:settings.setdefault('quote_conditions_by_profile',{})[config['profile_id']]=entry
+  else:settings['quote_conditions']=entry
+  c.execute('UPDATE settings SET data=? WHERE id=1',(json.dumps(settings,ensure_ascii=False),))
  return common_conditions(store)
 CUSTOMER_FIELDS=['name','address','postcode','city','country','email','siren','vat_number','contact']
 def templates():
@@ -183,6 +192,8 @@ def checks(p,d):
 def exemption(on):
  return 'TVA non applicable, article L. 223-3 du code des impositions sur les biens et services (CIBS).' if on>=date(2026,9,1) else 'TVA non applicable, article 293 B du code général des impôts.'
 def clauses(d):
+ if d.get('document_scope')=='general':
+  return [('Objet et périmètre',d['scope']),('Livrables et fournitures',d['deliverables']),('Délai et réalisation',d['delivery']+' '+d['start_conditions']),('Exclusions',d['exclusions']),('Validation et corrections',d['acceptance']+' '+d['revisions']),('Droits et éléments remis',d['ip_assets']+' '+d['ip_purpose']+' '+d['third_party']),('Suivi et maintenance',d['maintenance']),('Conditions particulières',d['additional_terms']),('Portée du document','Proposition à vérifier selon la clientèle, le pays et les obligations propres à la prestation. Ce document ne constate aucun paiement et ne vaut pas signature.')]
  advance=f"Acompte de {d['advance_percent']} % du total TTC à l’acceptation, avant démarrage, puis solde à la livraison conformément au périmètre. Il s’agit d’un acompte, et non d’arrhes." if Decimal(d['advance_percent']) else 'Aucune avance prévue ; règlement du prix à la livraison conformément au périmètre.'
  due=f"à {d['payment_days']} jours de sa date d’émission" if d['payment_days'] else 'comptant à réception de la facture'
  processing={'none':'Seules des données fictives ou anonymisées sont prévues pour la réalisation ; aucun traitement pour le compte du client n’est inclus.','processor':'Le traitement pour le compte du client est limité aux instructions et conditions de l’annexe RGPD reproduite ci-après.','assess':'Les traitements, accès et services restent à qualifier pour cette mission. Aucune annexe de sous-traitance n’est réputée convenue tant qu’elle n’a pas été adaptée et acceptée.'}[d['data_processing']]
@@ -204,11 +215,7 @@ def pdf_bytes(snapshot,draft=False):
  if importlib.util.find_spec('reportlab'):
   from quote_pdf import build
   return build(payload)
- runtime=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3'
- if not runtime.is_file():raise ValueError('Génération PDF indisponible : utiliser le Python fourni avec Codex ou installer reportlab depuis requirements.txt.')
- result=subprocess.run([str(runtime),str(ROOT/'quote_pdf.py')],input=json.dumps(payload,ensure_ascii=False).encode(),stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=45)
- if result.returncode or not result.stdout.startswith(b'%PDF-'):raise ValueError('Échec de génération PDF ; aucun numéro ne doit être consommé. Vérifier le moteur PDF.')
- return result.stdout
+ raise ValueError('Génération PDF indisponible : installer reportlab depuis requirements.txt dans l’environnement Python du serveur.')
 
 def event(c,id,kind,detail):c.execute('INSERT INTO quote_events(quote_id,created,event,detail) VALUES(?,?,?,?)',(id,stamp(),kind,json.dumps(detail,ensure_ascii=False)))
 def raw(store,id):
@@ -223,15 +230,24 @@ def get(store,id):
  else:snapshot=None
  with store.db() as c:events=[dict(x) for x in c.execute('SELECT created,event,detail FROM quote_events WHERE quote_id=? ORDER BY id',(id,))]
  return dict(id=id,prospect=r['prospect'],state=r['state'],version=r['version'],number=r['number'],issued_at=r['issued_at'],updated=r['updated'],parent=r['parent'],data=d,supplier=p,totals=snapshot['totals'] if snapshot else totals(d),checks=checks(p,d) if r['state']=='draft' else dict(errors=[],warnings=[],legal_version=snapshot['legal_version']),decision=json.loads(r['decision']) if r['decision'] else None,pdf_sha256=hashlib.sha256(r['pdf']).hexdigest() if r['pdf'] else None,events=events)
-def create(store,prospect=None,template='custom',parent=None):
+def create(store,prospect=None,template='custom',parent=None,client=None):
  chosen=next((t for t in templates() if t['key']==template),None)
  if not chosen:raise ValueError('Modèle de devis inconnu.')
  d=copy.deepcopy(DEFAULTS);d.update(common_conditions(store)['values']);d.update({k:copy.deepcopy(chosen[k]) for k in ['items','scope','deliverables','delivery','ip_assets'] if k in chosen})
+ import profiles
+ config=profiles.current(store)
+ if config['applied'] and config['profile_id']!='web_agency':
+  d.update(document_scope='general',title='Proposition de prestations et fournitures',scope='',deliverables='',delivery='Délai à convenir.',ip_assets='À préciser selon la prestation.',advance_percent='0',items=[line('Prestation ou fourniture à définir',0)])
  d['customer']=dict.fromkeys(CUSTOMER_FIELDS,'');d['customer']['country']='FR';d['valid_until']=(today()+timedelta(days=30)).isoformat();d['vat_mode']=profile(store)['vat_mode']
  if prospect is not None:
   if type(prospect) is not int:raise ValueError('Entreprise invalide.')
   p=store.get(prospect);d['customer'].update(name=p['entreprise'],email=p.get('email',''),contact=p.get('interlocuteur',''))
   if template=='custom' and p.get('estimation'):d['scope']=p['estimation']['scope'];d['items'][0]['label']=p['estimation']['label']+' - prix ferme à définir'
+ if client is not None:
+  import clients
+  customer=clients.get(store,client)['data'];d['customer'].update({k:customer.get(k,'') for k in CUSTOMER_FIELDS})
+  d['client_kind']='consumer' if customer.get('kind')=='individual' else 'b2b' if customer.get('kind','company')=='company' else 'protected'
+ if prospect is not None and p.get('customer_kind')=='individual':d['client_kind']='consumer'
  if parent:
   old=get(store,parent)
   if old['state']=='accepted':raise ValueError('Un devis accepté exige un avenant adapté ; la révision automatique est désactivée.')

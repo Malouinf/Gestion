@@ -46,9 +46,9 @@ class Pages(Canvas):
 
 def build(s):
  out=io.BytesIO();d=s['data'];p=s['supplier'];t=s['totals'];draft=s.get('draft',False)
- ref=s.get('number') or 'BROUILLON - SANS NUMERO';doc=SimpleDocTemplate(out,pagesize=A4,rightMargin=40,leftMargin=40,topMargin=58,bottomMargin=47,title='Devma - '+ref,author=value(p['legal_name']))
+ ref=s.get('number') or 'BROUILLON - SANS NUMERO';doc=SimpleDocTemplate(out,pagesize=A4,rightMargin=40,leftMargin=40,topMargin=58,bottomMargin=47,title=(p.get('trade_name') or p.get('legal_name') or 'Devis')+' - '+ref,author=value(p['legal_name']))
  def frame(c,doc):
-  c.saveState();c.setFillColor(PURPLE);c.setFont('DevmaBold',14);c.drawString(40,A4[1]-33,'Devma');c.setFillColor(MUTED);c.setFont('Devma',7);c.drawRightString(A4[0]-40,A4[1]-30,'DEVIS DE PRESTATIONS WEB')
+  c.saveState();c.setFillColor(PURPLE);c.setFont('DevmaBold',14);c.drawString(40,A4[1]-33,clean(p.get('trade_name') or p.get('legal_name') or 'Devis')[:40]);c.setFillColor(MUTED);c.setFont('Devma',7);c.drawRightString(A4[0]-40,A4[1]-30,'DEVIS DE PRESTATIONS')
   c.setStrokeColor(LINE);c.line(40,A4[1]-42,A4[0]-40,A4[1]-42);c.line(40,38,A4[0]-40,38);c.setFont('Devma',6.4);c.drawString(40,24,clean(ref)+'  |  '+s['legal_version'])
   if draft:
    c.saveState();c.translate(A4[0]/2,A4[1]/2);c.rotate(40);c.setFillColor(colors.HexColor('#eeeef5'));c.setFont('DevmaBold',49);c.drawCentredString(0,0,'BROUILLON');c.restoreState()
@@ -59,7 +59,7 @@ def build(s):
  name=value(p['legal_name'])+(' - Entrepreneur individuel (EI)' if p['entity']=='EI' else (' - '+p['legal_form'] if p['legal_form'] else ''))
  seller=[name,('Nom commercial : '+p['trade_name']) if p['trade_name'] else '',value(p['address']),value(p['postcode'])+' '+value(p['city'])+' - '+value(p['country']), 'SIREN : '+value(p['siren'])+' | SIRET : '+value(p['siret']),value(p['registration']),('Capital : '+p['capital']) if p['entity']=='company' else '',('TVA : '+p['vat_number']) if p['vat_number'] else '',value(p['email'])+' | '+value(p['phone'])]
  client=d['customer'];buyer=[value(client['name']),value(client['address']),value(client['postcode'])+' '+value(client['city'])+' - '+value(client['country']),('SIREN : '+client['siren']) if client['siren'] else '',('TVA : '+client['vat_number']) if client['vat_number'] else '',('Interlocuteur : '+client['contact']) if client['contact'] else '',value(client['email'])]
- parties=Table([[para('PRESTATAIRE','tablehead'),para('CLIENT PROFESSIONNEL','tablehead')],[para('\n'.join(x for x in seller if x)),para('\n'.join(x for x in buyer if x))]],colWidths=[WIDTH/2,WIDTH/2],hAlign='LEFT',splitInRow=1)
+ parties=Table([[para('PRESTATAIRE','tablehead'),para('CLIENT PARTICULIER' if d['client_kind']=='consumer' else 'CLIENT / ORGANISME' if d['client_kind']=='protected' else 'CLIENT PROFESSIONNEL','tablehead')],[para('\n'.join(x for x in seller if x)),para('\n'.join(x for x in buyer if x))]],colWidths=[WIDTH/2,WIDTH/2],hAlign='LEFT',splitInRow=1)
  parties.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),15),('BOTTOMPADDING',(0,0),(-1,-1),6)]));flow.extend([parties,Spacer(1,8),para(d['title'],'section')])
  if s.get('parent_number'):flow.append(para('Nouvelle proposition faisant référence au devis '+s['parent_number']+'. Son remplacement éventuel requiert l’accord des parties.','small'))
  rows=[[para(x,'tablehead') for x in ['Prestation / livrable','Qté','Unité','PU HT','Remise','TVA','Total HT']]]

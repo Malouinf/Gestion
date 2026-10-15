@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT=Path(__file__).resolve().parent
-FIELDS={'name':'Nom légal / entreprise','trade_name':'Nom commercial','activity':'Activité','contact':'Interlocuteur','contact_role':'Fonction de l’interlocuteur','email':'Email professionnel','phone':'Téléphone','website':'Site internet','address':'Adresse de facturation','postcode':'Code postal','city':'Ville','country':'Pays (code à deux lettres)','siren':'SIREN','siret':'SIRET','vat_number':'Numéro de TVA'}
+FIELDS={'name':'Nom complet / raison sociale','trade_name':'Nom commercial','activity':'Activité','contact':'Interlocuteur','contact_role':'Fonction de l’interlocuteur','email':'Email','phone':'Téléphone','website':'Site internet','address':'Adresse de facturation','postcode':'Code postal','city':'Ville','country':'Pays (code à deux lettres)','siren':'SIREN','siret':'SIRET','vat_number':'Numéro de TVA'}
 SCHEMA='devma-client-intake/v1'
 def stamp():return datetime.now(timezone.utc).isoformat()
 def clock():return int(time.time())
@@ -17,8 +17,11 @@ def init_schema(c):
  CREATE TABLE IF NOT EXISTS client_intake_limits(bucket TEXT PRIMARY KEY,started INTEGER NOT NULL,attempts INTEGER NOT NULL);
  CREATE TABLE IF NOT EXISTS client_events(id INTEGER PRIMARY KEY,client_id INTEGER NOT NULL,created TEXT NOT NULL,event TEXT NOT NULL);''')
 def clean(x,public=False):
- if not isinstance(x,dict) or set(x)-set(FIELDS)-({'notes'} if not public else set()):raise ValueError('Champs de fiche client non autorisés.')
+ if not isinstance(x,dict) or set(x)-set(FIELDS)-({'notes','kind','relationship'} if not public else set()):raise ValueError('Champs de fiche client non autorisés.')
  d={}
+ if not public:
+  d['kind']=x.get('kind','company');d['relationship']=x.get('relationship','client')
+  if d['kind'] not in ('individual','company','association','public','other') or d['relationship'] not in ('client','beneficiary','member','participant','partner'):raise ValueError('Type de contact ou relation invalide.')
  for k in [*FIELDS]+([] if public else ['notes']):
   value=x.get(k,'');limit=4000 if k=='notes' else 1000 if k=='address' else 300
   if not isinstance(value,str) or len(value)>limit or any(ord(ch)<32 and ch not in '\n\t' for ch in value):raise ValueError('Champ client invalide ou trop long.')
@@ -33,6 +36,8 @@ def clean(x,public=False):
   d[k]=re.sub(r'\s','',d[k])
   if d[k] and not re.fullmatch(r'\d{'+str(n)+'}',d[k]):raise ValueError(k.upper()+' : format invalide.')
  if d['siret'] and d['siren'] and not d['siret'].startswith(d['siren']):raise ValueError('SIRET et SIREN incohérents.')
+ if not public and d['kind']=='individual':
+  for k in ('siren','siret','vat_number','trade_name'):d[k]=''
  return d
 
 def get(s,id,deleted=False):
@@ -54,7 +59,7 @@ def create(s,data,prospect_id=None):
 def from_prospect(s,p):
  if p.get('statut')!='Gagné':return
  mapping={'name':'entreprise','activity':'metier','contact':'interlocuteur','email':'email','phone':'telephone','website':'site'}
- return create(s,{**{k:p.get(v,'') for k,v in mapping.items()},'country':'FR'},p['id'])
+ return create(s,{**{k:p.get(v,'') for k,v in mapping.items()},'country':'FR','kind':p.get('customer_kind','company')},p['id'])
 def save(s,id,data,version):
  d=clean(data)
  with s.db() as c:

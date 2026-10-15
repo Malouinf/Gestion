@@ -1,0 +1,42 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      SAAS_ORIGIN: ${SAAS_ORIGIN:?Renseigner SAAS_ORIGIN dans .env}
+      SAAS_REGISTRATION: ${SAAS_REGISTRATION:-closed}
+      SAAS_TRUSTED_PROXY: 172.30.44.2
+    volumes:
+      - saas_data:/data
+    networks:
+      default:
+        ipv4_address: 172.30.44.3
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SAAS_DOMAIN: ${SAAS_DOMAIN:?Renseigner SAAS_DOMAIN dans .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      default:
+        ipv4_address: 172.30.44.2
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.30.44.0/24
+volumes:
+  saas_data:
+  caddy_data:
+  caddy_config:

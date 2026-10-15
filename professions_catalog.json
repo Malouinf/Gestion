@@ -1,0 +1,4507 @@
+[
+  {
+    "id": "job_0c389d101a5e",
+    "name": "Entreprise générale du bâtiment",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_c7b572de6fa0",
+    "name": "Maçon",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_0b70f1b04d63",
+    "name": "Terrassier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_53356ff0ad4b",
+    "name": "Couvreur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_ec4ce7ef1764",
+    "name": "Charpentier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_4fa81d5b3e89",
+    "name": "Zingueur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_206219756c50",
+    "name": "Étancheur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_f338f2f9c8a9",
+    "name": "Façadier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_ac1c3cf2a37e",
+    "name": "Ravaleur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_7c6d3590780d",
+    "name": "Peintre en bâtiment",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_d1dae1488e62",
+    "name": "Plâtrier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_5626af07c749",
+    "name": "Plaquiste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_e935798e77e7",
+    "name": "Staffeur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_c6e3c1d7b217",
+    "name": "Menuisier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_01078fd5a6f4",
+    "name": "Menuisier aluminium",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_83a40b1eb57d",
+    "name": "Menuisier PVC",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_cfb158903423",
+    "name": "Ébéniste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_234a02891908",
+    "name": "Agenceur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_e651b00cdd40",
+    "name": "Cuisiniste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_36d5edbe106d",
+    "name": "Installateur de salles de bains",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_baff626e7a21",
+    "name": "Carreleur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_2782773591f4",
+    "name": "Mosaïste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_f498ad77a8ab",
+    "name": "Parqueteur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_e2fbbc99283e",
+    "name": "Solier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_43bfed6cba33",
+    "name": "Moquettiste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_003d7c8254aa",
+    "name": "Plombier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_a8a240e87bcb",
+    "name": "Chauffagiste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_f74def429310",
+    "name": "Climaticien",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_e1761236564b",
+    "name": "Frigoriste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_1896a9a22386",
+    "name": "Électricien",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_b6d9fb21f035",
+    "name": "Domoticien",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_d194b4f6fe30",
+    "name": "Installateur de panneaux solaires",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_12d777705ed3",
+    "name": "Installateur de bornes de recharge",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_4deddabc8323",
+    "name": "Serrurier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_1c36b304a9ea",
+    "name": "Métallier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_49e2936516a8",
+    "name": "Ferronnier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_793d6f3bb6aa",
+    "name": "Vitrier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_b08873be5d2d",
+    "name": "Miroitier",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_3796841afb52",
+    "name": "Entreprise d’isolation",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_480db635f14b",
+    "name": "Entreprise de démolition",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_e3ebfdc55101",
+    "name": "Entreprise de rénovation",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_8e59c34a0816",
+    "name": "Entreprise d’assainissement",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_c1828dfcd43b",
+    "name": "Entreprise de désamiantage",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_78bfa8e20dae",
+    "name": "Entreprise de traitement de l’humidité",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_ef5fd166877d",
+    "name": "Installateur de piscines",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_8fa723fe677f",
+    "name": "Pisciniste entretien",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_36d68a6efe26",
+    "name": "Installateur de portails",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_4e99c72da681",
+    "name": "Installateur de stores",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_3d338dd71c55",
+    "name": "Installateur de volets",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_4e0154050353",
+    "name": "Installateur d’alarmes",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_6ff4f9de24d5",
+    "name": "Installateur de vidéosurveillance",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_553a4e7eca8c",
+    "name": "Installateur d’antennes",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_da0a2db360ec",
+    "name": "Ascensoriste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_9cd7e583a185",
+    "name": "Ramoneur",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_12d94355254b",
+    "name": "Fumiste",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_9fb779d34933",
+    "name": "Entreprise de maintenance multitechnique",
+    "sector": "Bâtiment Et Travaux",
+    "sectors": [
+      "Bâtiment Et Travaux"
+    ]
+  },
+  {
+    "id": "job_47664cd5888b",
+    "name": "Architecte",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_1fd722918f7b",
+    "name": "Architecte d’intérieur",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_353ae4184555",
+    "name": "Décorateur",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_cd74d66b62bf",
+    "name": "Designer d’espace",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_77afd4d4119d",
+    "name": "Maître d’œuvre",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_9b33ac6f4100",
+    "name": "Économiste de la construction",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_3eebce8258ff",
+    "name": "Bureau d’études",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_8d24e9a58f15",
+    "name": "Dessinateur en bâtiment",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_dcc1e9c9232b",
+    "name": "Géomètre",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_037df2a0ee69",
+    "name": "Diagnostiqueur immobilier",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_935974e92fb5",
+    "name": "Courtier en travaux",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_cc7706b7839b",
+    "name": "Agence immobilière",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_785f8729f7ee",
+    "name": "Agent commercial immobilier",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_a901906a3564",
+    "name": "Chasseur immobilier",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_a1429feff179",
+    "name": "Administrateur de biens",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_75e450118c72",
+    "name": "Gestionnaire locatif",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_739085609061",
+    "name": "Syndic",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_ff467e8aad3c",
+    "name": "Conciergerie",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_5d2c37f5218f",
+    "name": "Entreprise de home staging",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_961839fbd864",
+    "name": "Promoteur immobilier",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_f1cdf89c48c1",
+    "name": "Marchand de biens",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_7321deaaace6",
+    "name": "Gestionnaire de locations saisonnières",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_b507ce04e211",
+    "name": "Exploitant de coworking",
+    "sector": "Habitat, Conception Et Immobilier",
+    "sectors": [
+      "Habitat, Conception Et Immobilier"
+    ]
+  },
+  {
+    "id": "job_b07b98fd3318",
+    "name": "Paysagiste",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_2281822a60ed",
+    "name": "Jardinier",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_5b5122c4256e",
+    "name": "Élagueur",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_db3dca2c3b8a",
+    "name": "Arboriste",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_5bfa93bea79e",
+    "name": "Pépiniériste",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_4d66ecfcfc93",
+    "name": "Horticulteur",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_1a573ff5f2de",
+    "name": "Entreprise d’entretien d’espaces verts",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_913abb1eeb99",
+    "name": "Installateur d’arrosage",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_7c150f0c3b00",
+    "name": "Entreprise de clôtures",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_797f485472f3",
+    "name": "Entretien de piscines",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_ad7d8929f1c4",
+    "name": "Entreprise de débroussaillage",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_919f9dab04e6",
+    "name": "Bureau d’études environnement",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_8a45db9d2939",
+    "name": "Consultant environnement",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_51ae527ad342",
+    "name": "Entreprise de collecte de déchets",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_f9c6b5ea2e11",
+    "name": "Entreprise de recyclage",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_d807c9564cd7",
+    "name": "Entreprise de compostage",
+    "sector": "Jardin, Extérieur Et Environnement",
+    "sectors": [
+      "Jardin, Extérieur Et Environnement"
+    ]
+  },
+  {
+    "id": "job_50483049c6ff",
+    "name": "Nettoyage de bureaux",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_b22921947d1c",
+    "name": "Nettoyage résidentiel",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_7a51e883b819",
+    "name": "Ménage à domicile",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_2d83b8786e86",
+    "name": "Nettoyage de copropriétés",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_46cc44f45532",
+    "name": "Nettoyage de vitres",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_bcf365f1c2c7",
+    "name": "Nettoyage industriel",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_b16f380a28f8",
+    "name": "Nettoyage de fin de chantier",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_739666d25cc6",
+    "name": "Nettoyage de véhicules",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_3810c3548ccc",
+    "name": "Nettoyage de textiles",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_abfbd2495811",
+    "name": "Nettoyage de canapés",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_3449eade2f13",
+    "name": "Nettoyage de terrasses",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_fc25d524a695",
+    "name": "Blanchisserie",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_0b10367ac365",
+    "name": "Pressing",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_13a4d638c9d2",
+    "name": "Désinfection",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_96dd137b1e28",
+    "name": "Désinsectisation",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_4b1135283450",
+    "name": "Dératisation",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_4e8cd66d0829",
+    "name": "Entretien de locaux",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_8c127d95d099",
+    "name": "Gardiennage",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_d9117d91d24f",
+    "name": "Sécurité privée",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_998592f1965b",
+    "name": "Surveillance événementielle",
+    "sector": "Nettoyage Et Services Aux Locaux",
+    "sectors": [
+      "Nettoyage Et Services Aux Locaux"
+    ]
+  },
+  {
+    "id": "job_989ace59e1b2",
+    "name": "Garage automobile",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_53edf64f0ec4",
+    "name": "Mécanicien indépendant",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_207e62c5d021",
+    "name": "Mécanicien à domicile",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_a726d14f9407",
+    "name": "Carrossier",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_a204e82e3918",
+    "name": "Peintre automobile",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_8803e906cd16",
+    "name": "Centre de pneumatiques",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_0f5abc4e1c79",
+    "name": "Réparateur de pare-brise",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_ec3e38144c03",
+    "name": "Préparateur automobile",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_63ebc9086ff4",
+    "name": "Detailing automobile",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_3c67733d9f67",
+    "name": "Lavage automobile",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_969392b9d09a",
+    "name": "Dépanneur",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_ecf05cd808b7",
+    "name": "Remorqueur",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_0e28d02ba63c",
+    "name": "Concessionnaire",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_2a7bdaecd344",
+    "name": "Vendeur de véhicules d’occasion",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_a45c391e5f79",
+    "name": "Loueur de véhicules",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_558de55428fa",
+    "name": "Réparateur de motos",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_cb70209a86f9",
+    "name": "Concessionnaire moto",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_04a80139ce71",
+    "name": "Réparateur de vélos",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_dce7f4971492",
+    "name": "Magasin de vélos",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_650d516d5869",
+    "name": "Réparateur de trottinettes",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_8042e9410245",
+    "name": "Gestionnaire de flotte",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_7494860dab63",
+    "name": "Chauffeur VTC",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_12796d3d5f4e",
+    "name": "Taxi",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_7fb409b5685d",
+    "name": "Chauffeur privé",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_c0b9a7727d8a",
+    "name": "Transport de personnes",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_223b920d6da8",
+    "name": "Auto-école",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_9446c45fcad1",
+    "name": "École de conduite moto",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_98821d024e7d",
+    "name": "École de conduite poids lourds",
+    "sector": "Automobile Et Mobilité",
+    "sectors": [
+      "Automobile Et Mobilité"
+    ]
+  },
+  {
+    "id": "job_8f3fee80db17",
+    "name": "Transporteur routier",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_3e0c29ed6ca7",
+    "name": "Coursier",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_21bef81c5039",
+    "name": "Livreur",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_8ee0ea0135b5",
+    "name": "Entreprise de livraison locale",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_16aa8c530052",
+    "name": "Entreprise de déménagement",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_dbde6e5ef1ef",
+    "name": "Garde-meubles",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_133ca6e3c8b6",
+    "name": "Logisticien",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_38f125b7fd50",
+    "name": "Entrepôt",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_cb483e09f763",
+    "name": "Préparateur de commandes",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_cd86ffb726f0",
+    "name": "Commissionnaire de transport",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_ec14646a142f",
+    "name": "Messagerie",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_f1e58b5e1d25",
+    "name": "Transport frigorifique",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_7b097724f0b3",
+    "name": "Transport spécialisé",
+    "sector": "Transport Et Logistique",
+    "sectors": [
+      "Transport Et Logistique"
+    ]
+  },
+  {
+    "id": "job_e9a8e5a9d042",
+    "name": "Développeur indépendant",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_c7dafb4703f5",
+    "name": "Agence web",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_5c2443070c36",
+    "name": "Agence de développement",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_7450cb0ab134",
+    "name": "Développeur mobile",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_80aa4dc3114f",
+    "name": "Intégrateur web",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_193515786d95",
+    "name": "Créateur de sites sans code",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_a79a2fc37643",
+    "name": "Consultant informatique",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_c633397e5208",
+    "name": "Infogérant",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_d8c54ee0ad0e",
+    "name": "Technicien informatique",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_7a6770e618dd",
+    "name": "Réparateur informatique",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_ebc65b46e83a",
+    "name": "Installateur réseau",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_6199540c8f36",
+    "name": "Administrateur systèmes",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_052ea16cded0",
+    "name": "Consultant cybersécurité",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_a5e447a5ee08",
+    "name": "Consultant cloud",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_a7eed200bf58",
+    "name": "Consultant données",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_8f18a4d69aa4",
+    "name": "Consultant intelligence artificielle",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_34d1e140dc4e",
+    "name": "Spécialiste automatisation",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_437e00e19bcf",
+    "name": "Intégrateur CRM",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_59e0c051b6e4",
+    "name": "Intégrateur ERP",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_86125bb22d60",
+    "name": "Éditeur de logiciels",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_684e9dda83a8",
+    "name": "Prestataire d’assistance informatique",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_52ba2e3f6bf9",
+    "name": "Formateur informatique",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_00de5d8a1d1b",
+    "name": "Testeur logiciel",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_f7e348bce90d",
+    "name": "Designer UX",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_6eb67f0dc019",
+    "name": "Designer UI",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_71cd88bc696a",
+    "name": "Chef de projet numérique",
+    "sector": "Numérique Et Informatique",
+    "sectors": [
+      "Numérique Et Informatique"
+    ]
+  },
+  {
+    "id": "job_671f3f57eb6e",
+    "name": "Agence de communication",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_2cf2bc627c6e",
+    "name": "Agence marketing",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_3a16730147d2",
+    "name": "Consultant marketing",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_1f40977749c1",
+    "name": "Consultant SEO",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_32b36e3afa1e",
+    "name": "Consultant publicité en ligne",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_189fabacbd73",
+    "name": "Traffic manager",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_562b5755a009",
+    "name": "Community manager",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_7b8df44e6e0b",
+    "name": "Social media manager",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_ab40592c0baa",
+    "name": "Créateur de contenu",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_b849227d2225",
+    "name": "Rédacteur",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_abd064ed4044",
+    "name": "Copywriter",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_2d7a9ea1c0bb",
+    "name": "Journaliste indépendant",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_3e0d30483cd6",
+    "name": "Attaché de presse",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_af03ae8e3234",
+    "name": "Consultant relations publiques",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_fb028555b3f5",
+    "name": "Graphiste",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_4e61d728a0fb",
+    "name": "Illustrateur",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_df73ee65ee9b",
+    "name": "Directeur artistique",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_b7bbd00dc6b1",
+    "name": "Designer de marque",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_c0ce1d45250f",
+    "name": "Motion designer",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_1c555f02abde",
+    "name": "Animateur 2D",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_96011f73b4b1",
+    "name": "Artiste 3D",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_e0925c1bf878",
+    "name": "Maquettiste",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_610fd2fdc794",
+    "name": "Imprimeur",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_4d8b14eb8932",
+    "name": "Sérigraphe",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_e3a9a32e0f04",
+    "name": "Fabricant d’enseignes",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_609a44a5cde3",
+    "name": "Signaléticien",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_32ae5d0f9128",
+    "name": "Photographe",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_80f0393e8194",
+    "name": "Vidéaste",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_61bcda69aff4",
+    "name": "Réalisateur",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_0570d797c849",
+    "name": "Monteur vidéo",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_a1697eea99b9",
+    "name": "Ingénieur du son",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_7c5ed4cb8e56",
+    "name": "Studio d’enregistrement",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_3e1182dea639",
+    "name": "Producteur de podcasts",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_37ac7393faa7",
+    "name": "Voix off",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_e41445751371",
+    "name": "Traducteur",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_ef5b47e46984",
+    "name": "Interprète",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_a8f9bd89413f",
+    "name": "Correcteur",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_be6bd11a59a1",
+    "name": "Écrivain public",
+    "sector": "Communication, Marketing Et Création",
+    "sectors": [
+      "Communication, Marketing Et Création"
+    ]
+  },
+  {
+    "id": "job_586b7a8114f3",
+    "name": "Consultant indépendant",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_269935792bb0",
+    "name": "Consultant en stratégie",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_aa9f39939860",
+    "name": "Consultant en organisation",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_05c4a6087091",
+    "name": "Consultant en management",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_155f398901d2",
+    "name": "Consultant commercial",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_2455a23f56c3",
+    "name": "Consultant achats",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_0199db45d612",
+    "name": "Consultant qualité",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_2e64b151fac5",
+    "name": "Consultant RSE",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_85beedf2443d",
+    "name": "Consultant RH",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_76e2366dd976",
+    "name": "Recruteur",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_499f9fb1c35d",
+    "name": "Cabinet de recrutement",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_be0d8502ca63",
+    "name": "Chasseur de têtes",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_fe86fa4ef1a5",
+    "name": "Assistant indépendant",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_b2a5afeb706a",
+    "name": "Assistant administratif",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_f61d6f037ff9",
+    "name": "Secrétaire indépendant",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_f83c5df025a3",
+    "name": "Office manager",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_d508dc1f082e",
+    "name": "Assistant commercial",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_66a9c2f70669",
+    "name": "Assistant de direction",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_3bbc31d4268c",
+    "name": "Gestionnaire de paie",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_e4d5ebd2a001",
+    "name": "Prestataire de saisie",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_2c54326c246a",
+    "name": "Centre d’appels",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_89b6251f23ff",
+    "name": "Service client externalisé",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_eb4ae691eb7f",
+    "name": "Cabinet d’études",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_6b235732fc33",
+    "name": "Institut de sondage",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_deb6fdd80e64",
+    "name": "Organisme de certification",
+    "sector": "Conseil Et Services Aux Entreprises",
+    "sectors": [
+      "Conseil Et Services Aux Entreprises"
+    ]
+  },
+  {
+    "id": "job_9a258d488bdc",
+    "name": "Avocat",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_223a849147e6",
+    "name": "Cabinet juridique",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_455343dc0c15",
+    "name": "Notaire",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_fa70ba10073f",
+    "name": "Commissaire de justice",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_f2dc7291b6f7",
+    "name": "Médiateur",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_96d87f0b304f",
+    "name": "Expert-comptable",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_49cf1f3eed0d",
+    "name": "Cabinet comptable",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_50736b6fe247",
+    "name": "Commissaire aux comptes",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_3cf87c36ad35",
+    "name": "Courtier en assurance",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_210f29173809",
+    "name": "Agent d’assurance",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_e0d5482fc384",
+    "name": "Courtier en crédit",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_ba1cf70f9119",
+    "name": "Conseiller en gestion de patrimoine",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_81a9f62db22d",
+    "name": "Consultant financier",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_68934cf1f523",
+    "name": "Expert d’assurance",
+    "sector": "Professions Juridiques Et Financières",
+    "sectors": [
+      "Professions Juridiques Et Financières"
+    ]
+  },
+  {
+    "id": "job_70f9b46b6c63",
+    "name": "Formateur indépendant",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_98f54af8660c",
+    "name": "Organisme de formation",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_da0d1e002b15",
+    "name": "Centre de formation",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_670e8a6c2e60",
+    "name": "École privée",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_ae337dbca837",
+    "name": "Professeur particulier",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_8bfeb9ae1710",
+    "name": "Soutien scolaire",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_88417d94775e",
+    "name": "Professeur de langues",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_e0c71c3f0257",
+    "name": "Professeur de musique",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_054249ea622d",
+    "name": "Professeur de chant",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_a083a7bbd109",
+    "name": "Professeur de danse",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_4c3078828bf7",
+    "name": "Coach professionnel",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_51c15bd21fa5",
+    "name": "Coach de carrière",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_531b6c07145c",
+    "name": "Coach en prise de parole",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_eeaff85555d2",
+    "name": "Consultant en bilan de compétences",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_f59fdf73d96f",
+    "name": "Accompagnateur à la création d’entreprise",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_d9d771df57e8",
+    "name": "Mentor",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_b738b200a92d",
+    "name": "Animateur d’ateliers",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_d156c1d25994",
+    "name": "Centre de préparation aux examens",
+    "sector": "Formation Et Accompagnement",
+    "sectors": [
+      "Formation Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_cbb154e01642",
+    "name": "Coach sportif",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_a02b35ceb3fe",
+    "name": "Préparateur physique",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_acb31d704f2f",
+    "name": "Professeur de yoga",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_35d0bea61060",
+    "name": "Professeur de Pilates",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_8e6fead90140",
+    "name": "Éducateur sportif",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_cfabed41f0a8",
+    "name": "Salle de sport",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_cfd0eedcc493",
+    "name": "Studio de fitness",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_9cd6bc736e39",
+    "name": "Club sportif",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_2ce70a44c9f3",
+    "name": "Association sportive",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs",
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_d554a390026f",
+    "name": "École de natation",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_9680c7ed09c7",
+    "name": "Moniteur de tennis",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_73811f9667af",
+    "name": "Moniteur d’équitation",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_8f5673fb5ca9",
+    "name": "Moniteur de ski",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_2a2130360889",
+    "name": "Moniteur de surf",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_3b8fb88645f7",
+    "name": "Moniteur de plongée",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_054cac87ef11",
+    "name": "Guide de randonnée",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_7817551199b8",
+    "name": "Guide de montagne",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_2953b39838ec",
+    "name": "Loueur de matériel sportif",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_98945a5aef11",
+    "name": "Organisateur d’activités",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_2e2cbcb0e62e",
+    "name": "Escape game",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_41fe9591a8f9",
+    "name": "Parc de loisirs",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_671474202301",
+    "name": "Centre de loisirs",
+    "sector": "Sport Et Loisirs",
+    "sectors": [
+      "Sport Et Loisirs"
+    ]
+  },
+  {
+    "id": "job_0d9f6f35c5eb",
+    "name": "Salon de coiffure",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_fceefd6cca31",
+    "name": "Coiffeur à domicile",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_5cfe7d9e3a71",
+    "name": "Barbier",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_9bb765fe0583",
+    "name": "Institut de beauté",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_9a6ae7b4cfd3",
+    "name": "Esthéticienne indépendante",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_a9b4eba5155a",
+    "name": "Prothésiste ongulaire",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_3133fd8dc0d0",
+    "name": "Technicienne de cils",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_6ff1f4acd6f1",
+    "name": "Spécialiste des sourcils",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_24b78e1e3205",
+    "name": "Maquilleur",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_d6e26f831c0d",
+    "name": "Maquilleur événementiel",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_fd519f16112c",
+    "name": "Spécialiste du maquillage permanent",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_01698ce1dc07",
+    "name": "Spa",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_570bade22677",
+    "name": "Praticien en massage bien-être",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_c4d6ec32af95",
+    "name": "Centre de bronzage",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_46b316dfbea4",
+    "name": "Conseiller en image",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_9bd175fd4103",
+    "name": "Tatoueur",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_8cd0c6d74d7d",
+    "name": "Perceur",
+    "sector": "Beauté Et Esthétique",
+    "sectors": [
+      "Beauté Et Esthétique"
+    ]
+  },
+  {
+    "id": "job_0557f7cb4ec5",
+    "name": "Cabinet médical",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_51a69553efaa",
+    "name": "Infirmier libéral",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_22843f75ad46",
+    "name": "Kinésithérapeute",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_7b8b47887885",
+    "name": "Ostéopathe",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_83d987e1feed",
+    "name": "Dentiste",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_054b29592247",
+    "name": "Orthodontiste",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_2f5ff67ce092",
+    "name": "Orthophoniste",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_2ec569730de6",
+    "name": "Orthoptiste",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_21088bcb7d60",
+    "name": "Psychologue",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_96f380bf71fa",
+    "name": "Psychomotricien",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_16955f3264cb",
+    "name": "Ergothérapeute",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_dc5709fab757",
+    "name": "Diététicien",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_f09197decca2",
+    "name": "Pédicure-podologue",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_2693798e1a99",
+    "name": "Sage-femme",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_f826119cf03e",
+    "name": "Audioprothésiste",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_dc7639057fab",
+    "name": "Opticien",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_8b455c7e2daf",
+    "name": "Centre de soins",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_b5825d42162e",
+    "name": "Sophrologue",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_22cf89b52b9c",
+    "name": "Praticien en relaxation",
+    "sector": "Santé Et Accompagnement",
+    "sectors": [
+      "Santé Et Accompagnement"
+    ]
+  },
+  {
+    "id": "job_55c4979293b4",
+    "name": "Aide à domicile",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_0e0f77966d58",
+    "name": "Accompagnement de personnes âgées",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_2ab240dccea8",
+    "name": "Assistance aux personnes en situation de handicap",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_3f2193a5e52e",
+    "name": "Garde d’enfants",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_514131f601f9",
+    "name": "Agence de garde d’enfants",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_d470b5a9a1b2",
+    "name": "Soutien administratif à domicile",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_e288f25aea9a",
+    "name": "Assistance informatique à domicile",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_084054b0ecd8",
+    "name": "Petits travaux",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_8ae91b7daf48",
+    "name": "Homme toutes mains",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_d99305381be2",
+    "name": "Repassage à domicile",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_a5d35aa6e76e",
+    "name": "Préparation de repas à domicile",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_9a4d11d122df",
+    "name": "Livraison de repas",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_9aceaaaa3903",
+    "name": "Accompagnement aux déplacements",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_066157931d0c",
+    "name": "Organisation de la maison",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_d48a967fe70a",
+    "name": "Home organiser",
+    "sector": "Services À La Personne",
+    "sectors": [
+      "Services À La Personne"
+    ]
+  },
+  {
+    "id": "job_4df333d25195",
+    "name": "Wedding planner",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_2caab92215c0",
+    "name": "Organisateur d’événements",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_d37752d2dc9e",
+    "name": "Agence événementielle",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_f2e1832cad34",
+    "name": "Décorateur événementiel",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_7700e595aea9",
+    "name": "Fleuriste événementiel",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_59b9bd321e28",
+    "name": "Traiteur événementiel",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_9cde7dd490c4",
+    "name": "DJ",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_0f2dad98f948",
+    "name": "Musicien",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_4a61a6c29582",
+    "name": "Groupe musical",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_6e7d5d567573",
+    "name": "Chanteur",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_55664f414d76",
+    "name": "Magicien",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_9369b07eb0e3",
+    "name": "Animateur",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_d4bbbeb62c97",
+    "name": "Artiste de spectacle",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_b52813567e19",
+    "name": "Technicien événementiel",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_b0c42bef5d17",
+    "name": "Régisseur",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_b0053c372d81",
+    "name": "Sonorisateur",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_3222aa502ad7",
+    "name": "Éclairagiste",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_5324f562de93",
+    "name": "Loueur de matériel événementiel",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_df2b0c2a7612",
+    "name": "Loueur de mobilier",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_3315c78ddc43",
+    "name": "Loueur de photobooth",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_5d295e9ef065",
+    "name": "Gestionnaire de salle de réception",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_9a2c9211a456",
+    "name": "Organisateur de salons",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_db96cbd4cf6b",
+    "name": "Organisateur de conférences",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_f5265da45330",
+    "name": "Billetterie événementielle",
+    "sector": "Événementiel Et Spectacle",
+    "sectors": [
+      "Événementiel Et Spectacle"
+    ]
+  },
+  {
+    "id": "job_ee275d64dafc",
+    "name": "Restaurant",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_c60b0f3d465c",
+    "name": "Restauration rapide",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_f6d0f0d53e60",
+    "name": "Food truck",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_143c6383fdcf",
+    "name": "Traiteur",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_71fbdc7d5be7",
+    "name": "Chef à domicile",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_13e18d6d838b",
+    "name": "Pâtissier",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_218478cbfb69",
+    "name": "Pâtissier à domicile",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_0e5e60ef6fe4",
+    "name": "Boulanger",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_2150ffdc211f",
+    "name": "Chocolatier",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_76ed57f0e08b",
+    "name": "Confiseur",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_9149a4a2c2c7",
+    "name": "Glacier",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_622edec784c7",
+    "name": "Boucher",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_d73f0f36e82b",
+    "name": "Charcutier",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_7ebd99009976",
+    "name": "Poissonnier",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_76d30ac8e510",
+    "name": "Fromager",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_9ffb0e220026",
+    "name": "Épicerie",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_51901ec791f1",
+    "name": "Épicerie fine",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_c5ce9715ddce",
+    "name": "Primeur",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_8f986d548f35",
+    "name": "Caviste",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_246565957112",
+    "name": "Torréfacteur",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_af9cac8a37c7",
+    "name": "Salon de thé",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_a860b858265b",
+    "name": "Café",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_fcde2b2edba5",
+    "name": "Bar",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_4b4f620a85ab",
+    "name": "Brasserie",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_4023ef96d787",
+    "name": "Service de préparation de repas",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_912b0d01138c",
+    "name": "Cuisine partagée",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_1d8c28388e83",
+    "name": "Laboratoire alimentaire",
+    "sector": "Restauration Et Alimentation",
+    "sectors": [
+      "Restauration Et Alimentation"
+    ]
+  },
+  {
+    "id": "job_6166ec3bcfc4",
+    "name": "Boutique de vêtements",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_f3c80e88f88d",
+    "name": "Boutique de chaussures",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_3f0e15f2f190",
+    "name": "Maroquinerie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_759b12319a98",
+    "name": "Bijouterie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_a6b8329baa0e",
+    "name": "Horlogerie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_20a072e811dd",
+    "name": "Parfumerie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_6f36f8f40bd9",
+    "name": "Boutique de cosmétiques",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_ef44a89a3d8f",
+    "name": "Fleuriste",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_c4b1f8309943",
+    "name": "Librairie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_1b3902f2fa9c",
+    "name": "Papeterie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_866cc0e70673",
+    "name": "Magasin de jouets",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_3309cacbbbe1",
+    "name": "Magasin de décoration",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_055562c0b8bf",
+    "name": "Magasin de meubles",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_4db4e4e53de1",
+    "name": "Magasin d’électroménager",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_a9abf9705eed",
+    "name": "Magasin d’électronique",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_875af93c5acb",
+    "name": "Quincaillerie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_d989b90f4785",
+    "name": "Magasin de bricolage",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_c9c682447309",
+    "name": "Magasin de matériaux",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_68c50b1f03da",
+    "name": "Magasin de pièces automobiles",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_c10f7087c52a",
+    "name": "Animalerie",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_0c63503f97ed",
+    "name": "Boutique de cadeaux",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_0a12740defb9",
+    "name": "Concept store",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_2667673a8dd1",
+    "name": "Brocanteur",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_04013f3f7e29",
+    "name": "Antiquaire",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_b174acdf1b4d",
+    "name": "Dépôt-vente",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_67b9304a2f2a",
+    "name": "Commerce ambulant",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_ba9beccd0740",
+    "name": "Vendeur sur marchés",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_061c5b0db901",
+    "name": "Grossiste",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_b6e3c8ee3e81",
+    "name": "Distributeur",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_7943469101de",
+    "name": "Boutique en ligne",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_41d61899b22b",
+    "name": "Vendeur sur marketplaces",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_1a4f503ab13d",
+    "name": "Marque vendant directement aux consommateurs",
+    "sector": "Commerce Et Distribution",
+    "sectors": [
+      "Commerce Et Distribution"
+    ]
+  },
+  {
+    "id": "job_dc25c026c45d",
+    "name": "Couturier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_e5eead5bc75b",
+    "name": "Retoucheur",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_20c314b6ff8b",
+    "name": "Créateur de vêtements",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_3ec5f7c82494",
+    "name": "Modéliste",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_27dd572680b2",
+    "name": "Maroquinier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_081240ed6a2e",
+    "name": "Cordonnier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_4a036662b325",
+    "name": "Sellier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_b108026dbaa5",
+    "name": "Tapissier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_41da258964e4",
+    "name": "Restaurateur de meubles",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_fc3d680249fe",
+    "name": "Luthier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_76cc4e6b5fc9",
+    "name": "Facteur d’instruments",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_9f19812ed3e0",
+    "name": "Céramiste",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_80db03b5837a",
+    "name": "Potier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_2600dbf8c6f3",
+    "name": "Verrier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_e75b21f7579c",
+    "name": "Vitrailliste",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_952e5ff75546",
+    "name": "Bijoutier créateur",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_4cd7c09c852e",
+    "name": "Joaillier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_2fda6850ac83",
+    "name": "Graveur",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_fae75a41ee86",
+    "name": "Sculpteur",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_a4e9ba0dcccc",
+    "name": "Artisan d’art",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_0df296307fc3",
+    "name": "Fabricant de bougies",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_82923ba30192",
+    "name": "Savonnier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_8fdd6986ecfc",
+    "name": "Fabricant de cosmétiques",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_c64d58aed50f",
+    "name": "Atelier de fabrication",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_991b3478a72d",
+    "name": "Fabricant de mobilier",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_a821f67b73cc",
+    "name": "Imprimeur 3D",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_d8255f4918cb",
+    "name": "Atelier de prototypage",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_149085471cd8",
+    "name": "Atelier de découpe laser",
+    "sector": "Artisanat Et Fabrication",
+    "sectors": [
+      "Artisanat Et Fabrication"
+    ]
+  },
+  {
+    "id": "job_b0ca6827e660",
+    "name": "Atelier d’usinage",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_ffe487f74fb2",
+    "name": "Chaudronnier",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_186de70b860c",
+    "name": "Soudeur",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_6711c2478e7c",
+    "name": "Tôlier",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_c3874fbbcba8",
+    "name": "Mécanicien industriel",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_846d80662d33",
+    "name": "Maintenance industrielle",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_15f260e1b395",
+    "name": "Électromécanicien",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_b58e373bd5ec",
+    "name": "Automaticien",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_4e31001f27b6",
+    "name": "Intégrateur robotique",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_6ce92e898f35",
+    "name": "Bureau de méthodes",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_29a33511addd",
+    "name": "Bureau de conception industrielle",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_8d0a6feb37c0",
+    "name": "Fabricant de machines",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_2e5c887589b4",
+    "name": "Sous-traitant industriel",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_89c14348d52a",
+    "name": "Plasturgiste",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_e2e4962227a0",
+    "name": "Entreprise de conditionnement",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_a9102c7863ec",
+    "name": "Entreprise d’assemblage",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_ab92eeee9a01",
+    "name": "Laboratoire d’essais",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_581cea42bec2",
+    "name": "Contrôle qualité",
+    "sector": "Industrie Et Maintenance",
+    "sectors": [
+      "Industrie Et Maintenance"
+    ]
+  },
+  {
+    "id": "job_229a14577e19",
+    "name": "Agriculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_b86b743be02b",
+    "name": "Maraîcher",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_665993df256c",
+    "name": "Arboriculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_8ad6775c3f25",
+    "name": "Viticulteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_291bfd1e10f6",
+    "name": "Vigneron",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_001ca04ce032",
+    "name": "Éleveur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_fa55fe707f31",
+    "name": "Apiculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_63b7abe0dcf9",
+    "name": "Aviculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_62cf58488188",
+    "name": "Producteur laitier",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_cad4ddaee527",
+    "name": "Producteur de plantes",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_b1c69a66e3da",
+    "name": "Producteur de semences",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_8f404339ad1f",
+    "name": "Exploitation biologique",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_e1ef81feb88d",
+    "name": "Exploitation en vente directe",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_5b451a5d20b5",
+    "name": "Ferme pédagogique",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_3259a19f1093",
+    "name": "Entreprise de travaux agricoles",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_0a79cfd801d8",
+    "name": "Entrepreneur forestier",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_43f804a46fe5",
+    "name": "Exploitant forestier",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_2cb52ab44385",
+    "name": "Aquaculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_e017b1e8cd77",
+    "name": "Pisciculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_d16679de39d0",
+    "name": "Ostréiculteur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_2b4ee3e97e3e",
+    "name": "Pêcheur professionnel",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_268b1b439e0e",
+    "name": "Brasseur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_8302e4baa460",
+    "name": "Cidrier",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_232be3481da5",
+    "name": "Distillateur",
+    "sector": "Agriculture Et Production",
+    "sectors": [
+      "Agriculture Et Production"
+    ]
+  },
+  {
+    "id": "job_6b2bdf924e7d",
+    "name": "Vétérinaire",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_2c6ea47fd502",
+    "name": "Clinique vétérinaire",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_9e51a7b50aec",
+    "name": "Toiletteur",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_c6095fe058bf",
+    "name": "Éducateur canin",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_58915c0fd582",
+    "name": "Comportementaliste animalier",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_be403fc49785",
+    "name": "Pet sitter",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_724a11e91713",
+    "name": "Promeneur de chiens",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_900fe3dfb6cc",
+    "name": "Pension animale",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_a7f9a7599ebc",
+    "name": "Éleveur d’animaux",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_c48782248b4b",
+    "name": "Centre équestre",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_76ce97fc2604",
+    "name": "Pension pour chevaux",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_a2c0021b82ea",
+    "name": "Maréchal-ferrant",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_dc2eacb34270",
+    "name": "Ostéopathe animalier",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_3ac87e988f38",
+    "name": "Transporteur animalier",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_67b9f35c2792",
+    "name": "Photographe animalier",
+    "sector": "Animaux",
+    "sectors": [
+      "Animaux"
+    ]
+  },
+  {
+    "id": "job_8d53a3e36729",
+    "name": "Hôtel",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_7be4ba5172a6",
+    "name": "Chambre d’hôtes",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_6fb24a282598",
+    "name": "Gîte",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_349cffd66232",
+    "name": "Camping",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_14dafdf78491",
+    "name": "Résidence de tourisme",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_fb8f732b062d",
+    "name": "Auberge",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_7c14218aaa72",
+    "name": "Hébergement insolite",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_d426b139e8e8",
+    "name": "Conciergerie touristique",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_bba8a73c0e02",
+    "name": "Agence de voyages",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_5724643b8b62",
+    "name": "Organisateur de séjours",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_6316052a7991",
+    "name": "Guide touristique",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_8f23433a848c",
+    "name": "Guide conférencier",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_f5b392cc68c1",
+    "name": "Organisateur d’excursions",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_2808c224a68a",
+    "name": "Loueur de bateaux",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_8d2fd9477edf",
+    "name": "Loueur de vélos touristiques",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_c25500b00d31",
+    "name": "Location de camping-cars",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_e387b1ab7124",
+    "name": "Centre de vacances",
+    "sector": "Tourisme Et Hébergement",
+    "sectors": [
+      "Tourisme Et Hébergement"
+    ]
+  },
+  {
+    "id": "job_e0c00e8e671e",
+    "name": "Association culturelle",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_42152f155c06",
+    "name": "Association caritative",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_17ded385026c",
+    "name": "Association professionnelle",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_cc2585df74ec",
+    "name": "Club",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_8ce333c5811a",
+    "name": "Fédération",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_e68d23685afb",
+    "name": "Collectif",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_975a0c6243cb",
+    "name": "Coopérative",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_531a6325ea68",
+    "name": "Comité d’entreprise",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_0ae48d15e0bd",
+    "name": "Tiers-lieu",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_f9d9cdbd4771",
+    "name": "Espace associatif",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_f79af483750c",
+    "name": "Centre culturel",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_73ea48ff7ff4",
+    "name": "Compagnie artistique",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_099b248ff810",
+    "name": "Association organisatrice d’événements",
+    "sector": "Associations Et Structures Collectives",
+    "sectors": [
+      "Associations Et Structures Collectives"
+    ]
+  },
+  {
+    "id": "job_b25cbdf4e3dc",
+    "name": "Détective privé",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_ba62aaa008bf",
+    "name": "Généalogiste",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_c8430fc339de",
+    "name": "Commissaire-priseur",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_dc310a7df7c8",
+    "name": "Expert en objets",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_c781ad0d6b37",
+    "name": "Entreprise de pompes funèbres",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_2fe943b6fc52",
+    "name": "Marbrier funéraire",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_3e385c2e0af3",
+    "name": "Service de location",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_e73c9dabc97b",
+    "name": "Réparateur multitechnique",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_8a628a28032a",
+    "name": "Réparateur d’électroménager",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_57c8eb07c968",
+    "name": "Réparateur de téléphones",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_5e9f8d832244",
+    "name": "Atelier de réparation",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_0e143b6513d3",
+    "name": "Service de numérisation",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_b8312a2ac1c6",
+    "name": "Archiviste",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_e19069f1b244",
+    "name": "Documentaliste",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  },
+  {
+    "id": "job_cf6d0ffde160",
+    "name": "Prestataire de conciergerie d’entreprise",
+    "sector": "Autres Activités",
+    "sectors": [
+      "Autres Activités"
+    ]
+  }
+]

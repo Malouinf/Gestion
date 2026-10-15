@@ -93,16 +93,17 @@ class Store:
             # Allocate within the same transaction as validation; failed forms leave no row.
             row=c.execute("INSERT INTO prospects(data) VALUES('{}')")
             p=dict.fromkeys(['entreprise','metier','zone','site','telephone','interlocuteur','source','observation','offre','angle','verification','priorite','email','email_source','email_checked','permission','permission_note','contact_verifie','rdv','devis','montant','date_action'],'')
-            p.update(id=row.lastrowid,statut='À qualifier',opposition=False,replied=False,bounced=False,historique=[],prochaine_action='Qualifier le besoin et vérifier les coordonnées avant tout contact')
+            p.update(customer_kind='company',id=row.lastrowid,statut='À qualifier',opposition=False,replied=False,bounced=False,historique=[],prochaine_action='Qualifier le besoin et vérifier les coordonnées avant tout contact')
             c.execute('UPDATE prospects SET data=? WHERE id=?',(json.dumps(p,ensure_ascii=False),p['id']))
             return self.save_prospect(p['id'],x)
     def save_prospect(self,id,x):
         with self.db() as c:
             p=self.get(id)
-            for key in ['entreprise','metier','zone','site','telephone','interlocuteur','source','observation','offre','angle','verification','priorite','email','email_source','email_checked','permission','permission_note','brevo_origin','brevo_consent_date','statut','prochaine_action','date_action','rdv','devis','montant','contact_verifie']:
+            for key in ['customer_kind','entreprise','metier','zone','site','telephone','interlocuteur','source','observation','offre','angle','verification','priorite','email','email_source','email_checked','permission','permission_note','brevo_origin','brevo_consent_date','statut','prochaine_action','date_action','rdv','devis','montant','contact_verifie']:
                 if key in x:
                     if not isinstance(x[key],str) or len(x[key])>2000:raise Problem('Champ invalide.')
                     p[key]=x[key].strip()
+            if p.get('customer_kind','company') not in ('individual','company','association','public','other'):raise Problem('Type de contact invalide.')
             if not p['entreprise'] or len(p['entreprise'])>200 or any(ch in p['entreprise'] for ch in '\r\n'):raise Problem('Renseignez un nom d’entreprise sur une ligne (200 caractères maximum).')
             for key,label in [('site','Le site'),('source','La source de l’observation')]:
                 value=p.get(key,'')
@@ -172,7 +173,10 @@ class Store:
                 context=f"Point de départ de ma proposition : {p['observation']}\n\n" if p['observation'] else ''
                 angle=f" Voici une piste à examiner ensemble : {p['angle']}" if p['angle'] else ''
                 source=f"\n\nSource de l’observation : {p['source']}" if p['source'] and p['observation'] else ''
-                body=f"Bonjour,\n\n{context}Je prépare Devma, une activité de création de sites pour les artisans.{angle}\n\nSi un projet de site est d’actualité pour {name}, je peux vous montrer une démonstration et en discuter pendant quinze minutes. Cela vous serait-il utile ?{source}"
+                settings=self.settings()
+                intro=settings.get('commercial_intro','Je prépare Devma, une activité de création de sites pour les artisans.')
+                proposal=settings.get('commercial_proposal',f"Si un projet de site est d’actualité pour {name}, je peux vous montrer une démonstration et en discuter pendant quinze minutes. Cela vous serait-il utile ?")
+                body=f"Bonjour,\n\n{context}{intro}{angle}\n\n{proposal}{source}"
             elif kind=='relance1':
                 subject=f'Suite à mon message — {name}'[:180]
                 body=f"Bonjour,\n\nJe reviens sur mon précédent message concernant la présentation des prestations de {name}. La piste proposée était : {p['angle']}\n\nSi vous avez un besoin en ce moment, je peux vous présenter un exemple lors d’un échange de quinze minutes. Sinon, dites-le-moi et je clôturerai ce suivi."
